@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d3557">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>MA Permit Practice</title>
+<style>
+:root{--bg:#f4f6f9;--card:#fff;--ink:#14213d;--muted:#5c677d;--line:#dde2ea;--accent:#1d3557;--ok:#1b7f3b;--ok-bg:#e3f4e8;--bad:#b42318;--bad-bg:#fde8e6;--chip:#e8edf5}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#1a2130;--ink:#e8ecf3;--muted:#9aa5b8;--line:#2c3547;--accent:#8fb3ff;--ok:#5fd38a;--ok-bg:#163423;--bad:#ff8a80;--bad-bg:#3a1b1b;--chip:#263045}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:640px;margin:0 auto;padding:16px 16px calc(96px + env(safe-area-inset-bottom))}
+h1{font-size:22px;margin:8px 0 4px}
+.muted{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.btn{display:block;width:100%;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--card);border-color:var(--accent);text-align:center;font-weight:600}
+.btn:disabled{opacity:.5;cursor:default}
+.choice:disabled{opacity:1;color:inherit}
+.btn small{display:block;color:var(--muted);font-size:13px}
+.btn.primary small{color:inherit;opacity:.8}
+.stack>*+*{margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{padding:6px 12px;border-radius:999px;background:var(--chip);border:1px solid transparent;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip.on{border-color:var(--accent);font-weight:600}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.top button{background:none;border:0;color:var(--accent);font:inherit;padding:6px 0;cursor:pointer}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:var(--accent)}
+.q{font-size:19px;font-weight:600;margin:4px 0 12px}
+.img{text-align:center;margin:4px 0 14px}
+.img img{max-width:100%;max-height:220px;object-fit:contain;border-radius:6px;background:#fff;padding:4px}
+.choice{display:flex;gap:10px;align-items:flex-start}
+.choice b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--chip);display:grid;place-items:center;font-size:14px}
+.choice.ok{background:var(--ok-bg);border-color:var(--ok)}
+.choice.bad{background:var(--bad-bg);border-color:var(--bad)}
+.choice.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.explain{margin-top:14px;padding:12px;border-radius:10px;background:var(--chip);font-size:15px}
+.explain strong.ok{color:var(--ok)}.explain strong.bad{color:var(--bad)}
+.foot{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.foot>div{max-width:640px;margin:0 auto;display:flex;gap:10px}
+.foot .btn{text-align:center}
+.big{font-size:44px;font-weight:700;margin:4px 0}
+.pass{color:var(--ok)}.fail{color:var(--bad)}
+.tag{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<main id="app"><p class="muted">Loading…</p></main>
+<div class="foot" id="foot" hidden><div id="footInner"></div></div>
+<script>
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} }
+};
+let Q = [], topics = [];
+let stats = store.get('stats', {});      // id -> {right, wrong, last: true|false}
+let topicSel = store.get('topics', null);
+let S = null;                             // current session
+
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]] } return a };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pool = () => Q.filter(q => !topicSel || topicSel.includes(q.topic));
+const missed = () => pool().filter(q => stats[q.id] && stats[q.id].last === false);
+const unseen = () => pool().filter(q => !stats[q.id]);
+
+function prep(q) {
+  const idx = q.choices.map((_, i) => i);
+  const order = q.lock ? idx : shuffle(idx);
+  return { ...q, order };
+}
+
+function foot(html) { $('#footInner').innerHTML = html || ''; $('#foot').hidden = !html; }
+
+function home() {
+  S = null;
+  const seen = Q.filter(q => stats[q.id]).length;
+  const m = missed().length, u = unseen().length, p = pool().length;
+  $('#app').innerHTML = `
+    <h1>MA Learner's Permit Practice</h1>
+    <p class="muted">${Q.length} questions from the Massachusetts RMV Class D Driver's Manual. The real exam has 25 questions, and you need 18 correct to pass.</p>
+    <div class="card"><div class="top"><span>Seen ${seen} of ${Q.length}</span><span>${m} to review</span></div>
+      <div class="bar"><i style="width:${seen / Q.length * 100}%"></i></div></div>
+    <div class="stack">
+      <button class="btn primary" onclick="start('study')">Study flashcards<small>${p} questions, shuffled, with answers explained</small></button>
+      <button class="btn" onclick="start('new')" ${u ? '' : 'disabled'}>Only questions I haven't seen<small>${u} left</small></button>
+      <button class="btn" onclick="start('missed')" ${m ? '' : 'disabled'}>Review my mistakes<small>${m} questions you got wrong last time</small></button>
+      <button class="btn" onclick="start('exam')">Practice exam<small>25 random questions, 25 minutes, answers shown at the end</small></button>
+    </div>
+    <div class="card"><div class="tag">Topics</div><div class="chips">
+      ${topics.map(t => `<span class="chip ${!topicSel || topicSel.includes(t) ? 'on' : ''}" onclick="toggleTopic('${esc(t)}')">${esc(t)} · ${Q.filter(q => q.topic === t).length}</span>`).join('')}
+    </div></div>
+    <p class="muted" style="text-align:center"><button class="chip" onclick="reset()">Reset progress</button></p>`;
+  foot('');
+}
+
+function toggleTopic(t) {
+  let sel = topicSel || topics.slice();
+  sel = sel.includes(t) ? sel.filter(x => x !== t) : sel.concat(t);
+  topicSel = sel.length && sel.length < topics.length ? sel : null;
+  store.set('topics', topicSel); home();
+}
+
+function reset() { if (confirm('Clear all progress?')) { stats = {}; store.set('stats', stats); home(); } }
+
+function start(mode) {
+  let list = mode === 'missed' ? missed() : mode === 'new' ? unseen() : pool();
+  list = shuffle(list);
+  if (mode === 'exam') list = list.slice(0, 25);
+  if (!list.length) return home();
+  S = { mode, list: list.map(prep), i: 0, picks: [], right: 0, ends: mode === 'exam' ? Date.now() + 25 * 60e3 : 0 };
+  show();
+  if (S.ends) tick();
+}
+
+function tick() {
+  if (!S || !S.ends) return;
+  const left = Math.max(0, S.ends - Date.now()), el = $('#timer');
+  if (el) el.textContent = `${Math.floor(left / 60e3)}:${String(Math.floor(left / 1e3) % 60).padStart(2, '0')}`;
+  if (!left) return finish();
+  setTimeout(tick, 1000);
+}
+
+function show() {
+  const q = S.list[S.i], picked = S.picks[S.i], exam = S.mode === 'exam';
+  const reveal = !exam && picked !== undefined;
+  $('#app').innerHTML = `
+    <div class="top"><button onclick="quit()">‹ Exit</button>
+      <span>${S.i + 1} / ${S.list.length}${exam ? ` · <span id="timer"></span>` : ` · ${S.right} right`}</span></div>
+    <div class="bar"><i style="width:${(S.i + 1) / S.list.length * 100}%"></i></div>
+    <div class="card">
+      <div class="tag">${esc(q.topic)}</div>
+      <div class="q">${esc(q.q)}</div>
+      ${q.img ? `<div class="img"><img src="${esc(q.img)}" alt=""></div>` : ''}
+      <div class="stack">${q.order.map((ci, n) => {
+        let cls = '';
+        if (reveal) cls = ci === q.answer ? 'ok' : ci === picked ? 'bad' : '';
+        else if (exam && ci === picked) cls = 'sel';
+        return `<button class="btn choice ${cls}" onclick="pick(${ci})" ${reveal ? 'disabled' : ''}><b>${'ABCD'[n]}</b><span>${esc(q.choices[ci])}</span></button>`;
+      }).join('')}</div>
+      ${reveal ? `<div class="explain"><strong class="${picked === q.answer ? 'ok' : 'bad'}">${picked === q.answer ? 'Correct.' : 'Incorrect.'}</strong> ${esc(q.explain)} <span class="muted">(Manual p. ${q.page})</span></div>` : ''}
+    </div>`;
+  const last = S.i === S.list.length - 1;
+  if (exam) foot(`${S.i ? '<button class="btn" onclick="go(-1)">Back</button>' : ''}<button class="btn primary" onclick="${last ? 'finish()' : 'go(1)'}">${last ? 'Finish exam' : 'Next'}</button>`);
+  else foot(reveal ? `<button class="btn primary" onclick="${last ? 'finish()' : 'go(1)'}">${last ? 'See results' : 'Next'}</button>` : '');
+  const nx = S.list[S.i + 1]; if (nx && nx.img) new Image().src = nx.img;
+  window.scrollTo(0, 0);
+}
+
+function record(q, ok) {
+  const s = stats[q.id] || { right: 0, wrong: 0 };
+  ok ? s.right++ : s.wrong++; s.last = ok;
+  stats[q.id] = s; store.set('stats', stats);
+}
+
+function pick(ci) {
+  const q = S.list[S.i];
+  if (S.mode === 'exam') { S.picks[S.i] = ci; return show(); }
+  if (S.picks[S.i] !== undefined) return;
+  S.picks[S.i] = ci;
+  if (ci === q.answer) S.right++;
+  record(q, ci === q.answer);
+  show();
+}
+
+function go(d) { S.i = Math.max(0, Math.min(S.list.length - 1, S.i + d)); show(); }
+function quit() { if (S.mode !== 'exam' || confirm('Leave the exam?')) home(); }
+
+function finish() {
+  const exam = S.mode === 'exam';
+  if (exam) { S.ends = 0; S.right = 0; S.list.forEach((q, i) => { const ok = S.picks[i] === q.answer; if (ok) S.right++; record(q, ok); }); }
+  const n = S.list.length, answered = exam ? n : S.picks.filter(p => p !== undefined).length;
+  const pass = S.right >= Math.ceil(n * 18 / 25);
+  const wrong = S.list.map((q, i) => ({ q, p: S.picks[i] })).filter(x => x.p !== x.q.answer && (exam || x.p !== undefined));
+  $('#app').innerHTML = `
+    <h1>${exam ? 'Exam results' : 'Session done'}</h1>
+    <div class="card" style="text-align:center">
+      <div class="big ${pass ? 'pass' : 'fail'}">${S.right} / ${answered}</div>
+      <div class="muted">${exam ? (pass ? 'Pass. 18 of 25 is needed.' : 'Not yet. 18 of 25 is needed.') : `${Math.round(S.right / Math.max(1, answered) * 100)}% correct`}</div>
+    </div>
+    ${wrong.length ? `<div class="tag">Review</div>` + wrong.map(({ q, p }) => `
+      <div class="card"><div class="q" style="font-size:16px">${esc(q.q)}</div>
+        ${q.img ? `<div class="img"><img src="${esc(q.img)}" alt="" style="max-height:120px"></div>` : ''}
+        ${p !== undefined ? `<div class="muted">Your answer: ${esc(q.choices[p])}</div>` : '<div class="muted">Not answered</div>'}
+        <div><strong class="pass">✓ ${esc(q.choices[q.answer])}</strong></div>
+        <div class="explain">${esc(q.explain)} <span class="muted">(Manual p. ${q.page})</span></div></div>`).join('') : ''}`;
+  foot(`<button class="btn" onclick="home()">Home</button><button class="btn primary" onclick="start('${S.mode === 'missed' ? 'missed' : S.mode}')">Again</button>`);
+  window.scrollTo(0, 0);
+}
+
+document.addEventListener('keydown', e => {
+  if (!S) return;
+  const n = '1234'.indexOf(e.key), q = S.list[S.i];
+  if (n >= 0 && n < q.order.length) pick(q.order[n]);
+  if (e.key === 'Enter' || e.key === 'ArrowRight') { const b = $('#footInner .primary'); b && b.click(); }
+  if (e.key === 'ArrowLeft' && S.mode === 'exam') go(-1);
+});
+
+fetch('questions.json').then(r => r.json()).then(d => {
+  Q = d; topics = [...new Set(d.map(q => q.topic))];
+  if (topicSel) { topicSel = topicSel.filter(t => topics.includes(t)); if (!topicSel.length) topicSel = null; }
+  home();
+});
+</script>
+</body>
+</html>

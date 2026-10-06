@@ -1,0 +1,4508 @@
+[
+ {
+  "id": "signs-001",
+  "topic": "Road Signs",
+  "q": "When you see this sign, you must:",
+  "img": "img/stop.png",
+  "choices": [
+   "Come to a complete stop, yield to pedestrians or other vehicles, and go carefully",
+   "Slow down and proceed if no traffic is coming",
+   "Stop only if other vehicles are present",
+   "Yield to vehicles on your left only"
+  ],
+  "answer": 0,
+  "explain": "A STOP sign always means \"come to a complete halt.\" Just slowing down is not enough.",
+  "page": 86
+ },
+ {
+  "id": "signs-002",
+  "topic": "Road Signs",
+  "q": "When approaching this sign, where must you stop?",
+  "img": "img/stop.png",
+  "choices": [
+   "At the edge of the intersection, even if there is a stop line",
+   "In the middle of the crosswalk",
+   "Past the stop line, where you can see best",
+   "Before any crosswalk or stop line painted on the pavement"
+  ],
+  "answer": 3,
+  "explain": "You must stop before any crosswalk or stop line painted on the pavement.",
+  "page": 86
+ },
+ {
+  "id": "signs-003",
+  "topic": "Road Signs",
+  "q": "If a 4-WAY or ALL WAY sign is added to a STOP sign at an intersection:",
+  "img": "img/stop.png",
+  "choices": [
+   "Only traffic on the smaller road must stop",
+   "The vehicle on the left has the right of way",
+   "All traffic coming to the intersection must stop, and the first vehicle in the intersection has the right of way",
+   "Traffic going straight does not need to stop"
+  ],
+  "answer": 2,
+  "explain": "All traffic must stop at a 4-WAY or ALL WAY stop. The first vehicle in the intersection has the right of way.",
+  "page": 86
+ },
+ {
+  "id": "signs-004",
+  "topic": "Road Signs",
+  "q": "When you see this sign, you should:",
+  "img": "img/yield.png",
+  "choices": [
+   "Come to a complete stop every time",
+   "Speed up to merge ahead of other traffic",
+   "Stop only for pedestrians",
+   "Slow down, be prepared to stop, and let vehicles, bicyclists, and pedestrians go before you proceed"
+  ],
+  "answer": 3,
+  "explain": "At a YIELD sign, slow down and be prepared to stop. Let vehicles, bicyclists, and pedestrians go before you proceed.",
+  "page": 86
+ },
+ {
+  "id": "signs-005",
+  "topic": "Road Signs",
+  "q": "At this sign, must you come to a complete stop?",
+  "img": "img/yield.png",
+  "choices": [
+   "Yes, always",
+   "Only if traffic conditions require it",
+   "No, never",
+   "Only at night"
+  ],
+  "answer": 1,
+  "explain": "At a YIELD sign you must come to a complete stop if traffic conditions require it.",
+  "page": 86
+ },
+ {
+  "id": "signs-006",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/do-not-enter.png",
+  "choices": [
+   "Do not enter this road from your direction",
+   "Road ends ahead",
+   "Stop ahead",
+   "No parking"
+  ],
+  "answer": 0,
+  "explain": "DO NOT ENTER is a regulatory sign; red means stop or prohibition.",
+  "page": 84
+ },
+ {
+  "id": "signs-007",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/no-u-turn.png",
+  "choices": [
+   "No left turn",
+   "Road curves ahead",
+   "Do not pass",
+   "No U-turn"
+  ],
+  "answer": 3,
+  "explain": "A red circle with a diagonal slash means something is prohibited. This sign prohibits U-turns.",
+  "page": 84
+ },
+ {
+  "id": "signs-008",
+  "topic": "Road Signs",
+  "q": "A red circle with a diagonal slash on a sign, like this one, means:",
+  "img": "img/no-left-turn.png",
+  "choices": [
+   "The action shown is prohibited",
+   "The action shown is allowed only at night",
+   "Caution, the action shown is coming up",
+   "The action shown is recommended"
+  ],
+  "answer": 0,
+  "explain": "Signs that use a red circle with a diagonal slash mean that something is prohibited. This one means no left turn.",
+  "page": 86
+ },
+ {
+  "id": "signs-009",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/left-lane-must-turn-left.png",
+  "choices": [
+   "Traffic in the left lane must turn left",
+   "Left turns are not allowed",
+   "The left lane is closed ahead",
+   "Left lane is for passing only"
+  ],
+  "answer": 0,
+  "explain": "LEFT LANE MUST TURN LEFT means vehicles in the left lane must turn left.",
+  "page": 84
+ },
+ {
+  "id": "signs-010",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/one-way.png",
+  "choices": [
+   "Road turns right ahead",
+   "Traffic moves only in the direction of the arrow",
+   "Detour to the right",
+   "Keep right"
+  ],
+  "answer": 1,
+  "explain": "A ONE WAY sign means traffic moves only in the direction of the arrow.",
+  "page": 84
+ },
+ {
+  "id": "signs-011",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/do-not-pass.png",
+  "choices": [
+   "Do not park",
+   "Do not enter",
+   "You may not overtake another vehicle",
+   "You may pass only on the right"
+  ],
+  "answer": 2,
+  "explain": "DO NOT PASS means you may not overtake another vehicle.",
+  "page": 84
+ },
+ {
+  "id": "signs-012",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/no-turn-on-red.png",
+  "choices": [
+   "You may turn right on red without stopping",
+   "No turns at any time",
+   "You may not turn right after stopping at a red light",
+   "Turn only on a red arrow"
+  ],
+  "answer": 2,
+  "explain": "NO TURN ON RED means you may not turn right after stopping at a red light.",
+  "page": 84
+ },
+ {
+  "id": "signs-013",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/keep-right.png",
+  "choices": [
+   "Road curves right ahead",
+   "Right lane ends",
+   "Keep to the right of the upcoming median or lane divider",
+   "One-way traffic to the right"
+  ],
+  "answer": 2,
+  "explain": "This sign means keep to the right of the upcoming median or lane divider.",
+  "page": 84
+ },
+ {
+  "id": "signs-014",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/school-zone-ahead.png",
+  "choices": [
+   "School zone ahead",
+   "Pedestrian crossing",
+   "Playground ahead",
+   "School bus stop"
+  ],
+  "answer": 0,
+  "explain": "This fluorescent yellow-green, five-sided sign warns of a school zone ahead.",
+  "page": 84
+ },
+ {
+  "id": "signs-015",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/merge.png",
+  "choices": [
+   "Lane merging from the right, watch for other traffic",
+   "Added lane, no need to merge",
+   "Road entering from the right",
+   "Right lane ends"
+  ],
+  "answer": 0,
+  "explain": "This sign warns of a lane merging from the right. Watch for other traffic.",
+  "page": 84
+ },
+ {
+  "id": "signs-016",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/added-lane.png",
+  "choices": [
+   "Lane merging, watch for other traffic",
+   "Divided highway begins",
+   "Added lane",
+   "Two-way traffic"
+  ],
+  "answer": 2,
+  "explain": "This warning sign means an added lane ahead.",
+  "page": 84
+ },
+ {
+  "id": "signs-017",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/winding-road.png",
+  "choices": [
+   "Road slippery when wet",
+   "Road curves right",
+   "Lanes shifting right",
+   "Winding road, multiple curves ahead"
+  ],
+  "answer": 3,
+  "explain": "This warning sign means a winding road with multiple curves ahead.",
+  "page": 84
+ },
+ {
+  "id": "signs-018",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/curve-right.png",
+  "choices": [
+   "Road curves right",
+   "Road entering from the right",
+   "Keep right",
+   "Lane merging from the right"
+  ],
+  "answer": 0,
+  "explain": "This yellow warning sign means the road curves right ahead. Slow down and obey the sign.",
+  "page": 84
+ },
+ {
+  "id": "signs-019",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/crossroad.png",
+  "choices": [
+   "Hospital ahead",
+   "Crossroad ahead",
+   "Road ends at junction",
+   "Railroad crossing ahead"
+  ],
+  "answer": 1,
+  "explain": "The plus-shaped symbol warns of a crossroad ahead.",
+  "page": 84
+ },
+ {
+  "id": "signs-020",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/soft-shoulder.png",
+  "choices": [
+   "Bumpy road ahead",
+   "Road slippery when wet",
+   "Road ends ahead",
+   "Area off the paved road is soft dirt and hazardous"
+  ],
+  "answer": 3,
+  "explain": "SOFT SHOULDER means the area off the paved road is soft dirt and hazardous.",
+  "page": 84
+ },
+ {
+  "id": "signs-021",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/stop-ahead.png",
+  "choices": [
+   "Traffic signal ahead",
+   "Railroad crossing ahead",
+   "Do not enter",
+   "Stop ahead"
+  ],
+  "answer": 3,
+  "explain": "This warning sign means stop ahead. Warning signs mean slow down and obey the sign.",
+  "page": 84
+ },
+ {
+  "id": "signs-022",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/side-road-right.png",
+  "choices": [
+   "Road curves right",
+   "Lane merging from the right",
+   "Road entering from the right",
+   "Keep right"
+  ],
+  "answer": 2,
+  "explain": "This sign warns of a road entering from the right.",
+  "page": 84
+ },
+ {
+  "id": "signs-023",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/no-passing-zone.png",
+  "choices": [
+   "You may pass with care",
+   "You may not cross the yellow line to pass",
+   "Road narrows ahead",
+   "End of no-passing zone"
+  ],
+  "answer": 1,
+  "explain": "The NO PASSING ZONE pennant means you may not cross the yellow line.",
+  "page": 84
+ },
+ {
+  "id": "signs-024",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/signal-ahead.png",
+  "choices": [
+   "Railroad crossing ahead",
+   "Pedestrian signal",
+   "Stop ahead",
+   "Traffic signal ahead"
+  ],
+  "answer": 3,
+  "explain": "This warning sign means there is a traffic signal ahead.",
+  "page": 84
+ },
+ {
+  "id": "signs-025",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/right-lane-ends.png",
+  "choices": [
+   "Added lane",
+   "Keep right",
+   "Divided highway begins",
+   "Right lane ends, road narrows"
+  ],
+  "answer": 3,
+  "explain": "This sign means the right lane ends and the road narrows.",
+  "page": 84
+ },
+ {
+  "id": "signs-026",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/slippery.png",
+  "choices": [
+   "Winding road",
+   "Soft shoulder",
+   "Road slippery when wet",
+   "Car wash ahead"
+  ],
+  "answer": 2,
+  "explain": "This warning sign means the road is slippery when wet.",
+  "page": 84
+ },
+ {
+  "id": "signs-027",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/t-intersection.png",
+  "choices": [
+   "Crossroad ahead",
+   "Road ends at junction",
+   "Road entering from the right",
+   "Do not enter"
+  ],
+  "answer": 1,
+  "explain": "This sign means the road ends at a junction (a T intersection).",
+  "page": 84
+ },
+ {
+  "id": "signs-028",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/circular-intersection.png",
+  "choices": [
+   "U-turn allowed",
+   "Circular intersection (rotary or roundabout) ahead",
+   "Detour ahead",
+   "Winding road"
+  ],
+  "answer": 1,
+  "explain": "This warning sign means a circular intersection is ahead.",
+  "page": 84
+ },
+ {
+  "id": "signs-029",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/two-direction-arrow.png",
+  "choices": [
+   "Traffic may flow on both sides of the sign",
+   "Divided highway ends",
+   "Two-way traffic",
+   "Road closed"
+  ],
+  "answer": 0,
+  "explain": "This sign means traffic may flow on both sides of the sign.",
+  "page": 84
+ },
+ {
+  "id": "signs-030",
+  "topic": "Road Signs",
+  "q": "When you see this sign, you should:",
+  "img": "img/railroad-ahead.png",
+  "choices": [
+   "Speed up to cross the tracks quickly",
+   "Slow down and prepare to stop",
+   "Stop only if a gate is down",
+   "Change lanes"
+  ],
+  "answer": 1,
+  "explain": "This round sign warns of a railroad crossing ahead. Slow down and prepare to stop, and never try to beat a train.",
+  "page": 86
+ },
+ {
+  "id": "signs-031",
+  "topic": "Road Signs",
+  "q": "This white sign marks the point where train tracks cross the road. If more than one track crosses the road:",
+  "img": "img/crossbuck.png",
+  "choices": [
+   "The number of tracks is posted below the crossbuck",
+   "The sign is painted yellow",
+   "A second crossbuck is placed on the left",
+   "A gate is always added"
+  ],
+  "answer": 0,
+  "explain": "If more than one track crosses a road, the number of tracks is posted below the crossbuck.",
+  "page": 86
+ },
+ {
+  "id": "signs-032",
+  "topic": "Road Signs",
+  "q": "If the lights at a railroad crossing begin to flash, you must stop:",
+  "img": "img/railroad-crossing-signal.png",
+  "choices": [
+   "On the tracks, then look both ways",
+   "At least 5 feet before the light post or gate",
+   "At least 15 feet before the light post or gate",
+   "At least 50 feet before the light post or gate"
+  ],
+  "answer": 2,
+  "explain": "If the lights begin to flash, you must stop at least 15 feet before the light post or gate.",
+  "page": 87
+ },
+ {
+  "id": "signs-033",
+  "topic": "Road Signs",
+  "q": "The gate is down and the lights are flashing at a railroad crossing, but you do not see a train. You should:",
+  "img": "img/railroad-crossing-signal.png",
+  "choices": [
+   "Remain stopped until the gate raises and the lights stop flashing",
+   "Drive carefully around the gate",
+   "Back up and use the next lane",
+   "Honk and proceed slowly"
+  ],
+  "answer": 0,
+  "explain": "Remain stopped until the gate raises and the lights stop flashing. Never drive around a lowered gate, even if you do not see a train.",
+  "page": 87
+ },
+ {
+  "id": "signs-034",
+  "topic": "Road Signs",
+  "q": "A warning sign like this one usually marks the start of a work zone. It tells you:",
+  "img": "img/road-work-1500ft.png",
+  "choices": [
+   "The speed limit in the work zone",
+   "Road work or utility work begins a certain distance down the road",
+   "The work zone has ended",
+   "A detour starts 1500 feet ahead"
+  ],
+  "answer": 1,
+  "explain": "The start of a work zone is indicated with a warning sign or electronic message sign. This sign usually refers to roadwork/utility work beginning at a certain distance down the road.",
+  "page": 87
+ },
+ {
+  "id": "signs-035",
+  "topic": "Road Signs",
+  "q": "In a work zone, a civil flagger like this one is directing traffic. You must:",
+  "img": "img/flagger.png",
+  "choices": [
+   "Proceed if the road looks clear",
+   "Follow the posted signs instead, if they are different",
+   "Obey only a police officer, not a flagger",
+   "Follow and obey the flagger's directions"
+  ],
+  "answer": 3,
+  "explain": "If a police officer or civil flagger is present, follow and obey their directions.",
+  "page": 87
+ },
+ {
+  "id": "signs-036",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/lane-closed-merge-left.png",
+  "choices": [
+   "The left lane is closed; move right",
+   "The right lane is closed and traffic should move to the left",
+   "The road is divided ahead",
+   "Two-way traffic ahead"
+  ],
+  "answer": 1,
+  "explain": "This sign means the right lane is closed and traffic should move to the left.",
+  "page": 88
+ },
+ {
+  "id": "signs-037",
+  "topic": "Road Signs",
+  "q": "What does this sign mean?",
+  "img": "img/lane-shift.png",
+  "choices": [
+   "Winding road ahead",
+   "Lane merging from the right",
+   "The lanes are shifting to the right",
+   "Road curves right"
+  ],
+  "answer": 2,
+  "explain": "This orange work zone sign means the lanes are shifting to the right.",
+  "page": 88
+ },
+ {
+  "id": "signs-038",
+  "topic": "Road Signs",
+  "q": "This portable arrow board in a work zone means:",
+  "img": "img/arrow-board-left.png",
+  "choices": [
+   "Left lane closure - merge right",
+   "Right lane closure - merge left",
+   "Detour to the left",
+   "Turn left at the next intersection"
+  ],
+  "answer": 1,
+  "explain": "Arrow boards show which lane is closed and which is open. This one means the right lane is closed; merge left.",
+  "page": 88
+ },
+ {
+  "id": "signs-039",
+  "topic": "Road Signs",
+  "q": "When you see devices like this drum lined up at an angle in your lane, you should:",
+  "img": "img/drum.png",
+  "choices": [
+   "Carefully merge into the adjacent travel lane",
+   "Stop and wait for a flagger",
+   "Drive between them",
+   "Use the shoulder to pass them"
+  ],
+  "answer": 0,
+  "explain": "Drums, cones, and tubular markers direct traffic away from a closed lane. Carefully merge into the adjacent travel lane.",
+  "page": 88
+ },
+ {
+  "id": "signs-040",
+  "topic": "Road Signs",
+  "q": "When road work closes a road, signs like this are posted to:",
+  "img": "img/detour.png",
+  "choices": [
+   "Mark a scenic route",
+   "Show the way to bypass the work zone and get back on the original road",
+   "Warn of a railroad crossing",
+   "Show where you may park"
+  ],
+  "answer": 1,
+  "explain": "Detour signs provide direction on bypassing the work zone and then getting back on the original road.",
+  "page": 88
+ },
+ {
+  "id": "signs-041",
+  "topic": "Road Signs",
+  "q": "Orange signs like this one mean:",
+  "img": "img/utility-work-ahead.png",
+  "choices": [
+   "Motorist services",
+   "Construction or maintenance warning",
+   "School zone",
+   "Recreational site"
+  ],
+  "answer": 1,
+  "explain": "ORANGE signs mean construction or maintenance warning.",
+  "page": 83
+ },
+ {
+  "id": "signs-042",
+  "topic": "Road Signs",
+  "q": "Blue signs like this one show:",
+  "img": "img/motorist-services.png",
+  "choices": [
+   "Highway directions",
+   "Historic sites",
+   "Construction areas",
+   "Motorist services such as gas, food, and lodging"
+  ],
+  "answer": 3,
+  "explain": "Blue signs list motorist services, like gas, food, and lodging.",
+  "page": 86
+ },
+ {
+  "id": "signs-043",
+  "topic": "Road Signs",
+  "q": "Brown signs like this one direct you to:",
+  "img": "img/point-of-interest.png",
+  "choices": [
+   "Hospitals",
+   "Highway exits",
+   "Recreational areas, parks, points of interest, and scenic sites",
+   "Construction detours"
+  ],
+  "answer": 2,
+  "explain": "Brown signs direct you to public recreational areas, state and national parks, points of interest, and scenic sites.",
+  "page": 86
+ },
+ {
+  "id": "signs-044",
+  "topic": "Road Signs",
+  "q": "This blue, red, and white shield is a:",
+  "img": "img/interstate.png",
+  "choices": [
+   "Massachusetts state highway route marker",
+   "Toll road sign",
+   "Interstate highway route marker",
+   "Scenic route sign"
+  ],
+  "answer": 2,
+  "explain": "Interstate highway signs are blue, red, and white shields.",
+  "page": 86
+ },
+ {
+  "id": "signs-045",
+  "topic": "Road Signs",
+  "q": "In Massachusetts, a white rectangular sign with black letters and border, like this one, marks a:",
+  "img": "img/state-route.png",
+  "choices": [
+   "Numbered state highway route",
+   "Mile marker",
+   "Interstate highway",
+   "Speed limit"
+  ],
+  "answer": 0,
+  "explain": "Numbered state highway routes are posted on white, rectangular signs with black letters and borders.",
+  "page": 86
+ },
+ {
+  "id": "signs-046",
+  "topic": "Road Signs",
+  "q": "What sign has this shape?",
+  "img": "img/shape-octagon.svg",
+  "choices": [
+   "Yield",
+   "Railroad crossing",
+   "School zone",
+   "Stop"
+  ],
+  "answer": 3,
+  "explain": "The eight-sided octagon shape means STOP.",
+  "page": 85
+ },
+ {
+  "id": "signs-047",
+  "topic": "Road Signs",
+  "q": "What sign has this shape?",
+  "img": "img/shape-pennant.svg",
+  "choices": [
+   "Yield",
+   "No passing zone",
+   "Warning",
+   "Guide/information"
+  ],
+  "answer": 1,
+  "explain": "The pennant shape is used for the NO PASSING ZONE sign.",
+  "page": 85
+ },
+ {
+  "id": "signs-048",
+  "topic": "Road Signs",
+  "q": "A sign with this five-sided shape means:",
+  "img": "img/shape-pentagon.svg",
+  "choices": [
+   "Interstate highway",
+   "School zone",
+   "Regulation",
+   "Railroad crossing"
+  ],
+  "answer": 1,
+  "explain": "The five-sided pentagon shape is used for school zone signs.",
+  "page": 85
+ },
+ {
+  "id": "signs-049",
+  "topic": "Road Signs",
+  "q": "A round sign like this means:",
+  "img": "img/shape-circle.svg",
+  "choices": [
+   "Stop ahead",
+   "Railroad crossing ahead",
+   "School zone",
+   "Yield"
+  ],
+  "answer": 1,
+  "explain": "The round sign is used to warn of a railroad crossing.",
+  "page": 85
+ },
+ {
+  "id": "signs-050",
+  "topic": "Road Signs",
+  "q": "A diamond-shaped sign like this is a:",
+  "img": "img/shape-diamond.svg",
+  "choices": [
+   "Warning sign",
+   "Guide sign",
+   "Regulation sign",
+   "Stop sign"
+  ],
+  "answer": 0,
+  "explain": "Diamond-shaped signs are warning signs.",
+  "page": 85
+ },
+ {
+  "id": "signals-001",
+  "topic": "Signals & Markings",
+  "q": "What is the fundamental speed law in Massachusetts?",
+  "img": null,
+  "choices": [
+   "Always drive at exactly the posted speed limit",
+   "You must never travel so fast that it is not safe",
+   "You may drive 5 mph over the limit to keep up with traffic",
+   "You only need to slow down if a sign tells you to"
+  ],
+  "answer": 1,
+  "explain": "You must never travel so fast that it is not safe. That is the fundamental speed law, even if the speed limit is higher.",
+  "page": 79
+ },
+ {
+  "id": "signals-002",
+  "topic": "Signals & Markings",
+  "q": "Unless posted otherwise, your speed would not be reasonable and proper if you drive over ___ in a school zone.",
+  "img": null,
+  "choices": [
+   "15 mph",
+   "25 mph",
+   "30 mph",
+   "20 mph"
+  ],
+  "answer": 3,
+  "explain": "Unless posted otherwise, driving over 20 mph in a school zone is not reasonable and proper.",
+  "page": 79
+ },
+ {
+  "id": "signals-003",
+  "topic": "Signals & Markings",
+  "q": "Unless posted otherwise, your speed would not be reasonable and proper if you drive over ___ in a thickly settled or business district.",
+  "img": null,
+  "choices": [
+   "30 mph",
+   "20 mph",
+   "40 mph",
+   "45 mph"
+  ],
+  "answer": 0,
+  "explain": "Unless signs show a 25 mph limit, driving over 30 mph in a thickly settled or business district is not reasonable and proper.",
+  "page": 79
+ },
+ {
+  "id": "signals-004",
+  "topic": "Signals & Markings",
+  "q": "Unless posted otherwise, your speed would not be reasonable and proper if you drive over ___ outside a thickly settled or business district.",
+  "img": null,
+  "choices": [
+   "30 mph",
+   "50 mph",
+   "40 mph",
+   "55 mph"
+  ],
+  "answer": 2,
+  "explain": "Unless posted otherwise, the limit is 40 mph outside a thickly settled or business district (50 mph on a highway outside one).",
+  "page": 79
+ },
+ {
+  "id": "signals-005",
+  "topic": "Signals & Markings",
+  "q": "Unless posted otherwise, your speed would not be reasonable and proper if you drive over ___ on a highway outside a thickly settled or business district.",
+  "img": null,
+  "choices": [
+   "40 mph",
+   "45 mph",
+   "65 mph",
+   "50 mph"
+  ],
+  "answer": 3,
+  "explain": "Unless posted otherwise, driving over 50 mph on a highway outside a thickly settled or business district is not reasonable and proper.",
+  "page": 79
+ },
+ {
+  "id": "signals-006",
+  "topic": "Signals & Markings",
+  "q": "A \"thickly settled district\" is an area where buildings are:",
+  "img": null,
+  "choices": [
+   "Fewer than 200 feet apart for a distance of 1/4 mile or more",
+   "Fewer than 500 feet apart for a distance of 1 mile or more",
+   "Fewer than 100 feet apart for a distance of 1/2 mile or more",
+   "Within 1,000 feet of a school"
+  ],
+  "answer": 0,
+  "explain": "A thickly settled district is an area where buildings are fewer than 200 feet apart for a distance of 1/4 mile or more.",
+  "page": 80
+ },
+ {
+  "id": "signals-007",
+  "topic": "Signals & Markings",
+  "q": "You are driving 40 mph in a heavy rainstorm on a highway with this speed limit. Which is true?",
+  "img": "img/speed-limit-50.png",
+  "choices": [
+   "You cannot get a ticket because you are under the limit",
+   "You can get a ticket for driving too fast",
+   "You must speed up to the posted limit",
+   "You must turn on your hazard lights and drive on the shoulder"
+  ],
+  "answer": 1,
+  "explain": "Speed limits are based on ideal conditions. If you drive 40 mph in a heavy rainstorm on a 50 mph highway, you can get a ticket for driving too fast.",
+  "page": 80
+ },
+ {
+  "id": "signals-008",
+  "topic": "Signals & Markings",
+  "q": "What does this sign mean?",
+  "img": "img/reduced-speed-ahead.png",
+  "choices": [
+   "Minimum speed is 45 mph",
+   "Advisory speed for the next curve",
+   "The speed limit ahead will be reduced to 45 mph",
+   "Speed limit ends ahead"
+  ],
+  "answer": 2,
+  "explain": "This is a Reduced Speed Ahead sign: the speed limit ahead will be 45 mph.",
+  "page": 80
+ },
+ {
+  "id": "signals-009",
+  "topic": "Signals & Markings",
+  "q": "Some communities have a thickly settled speed limit of 25 mph unless posted otherwise, as shown on this sign. Where are these signs posted?",
+  "img": "img/thickly-settled-citywide.png",
+  "choices": [
+   "Only near schools",
+   "Only on state highways",
+   "Only at traffic signals",
+   "At all entrances to these cities and towns"
+  ],
+  "answer": 3,
+  "explain": "Some communities have a 25 mph thickly settled limit unless posted otherwise, and signs are posted at all entrances to these cities and towns.",
+  "page": 80
+ },
+ {
+  "id": "signals-010",
+  "topic": "Signals & Markings",
+  "q": "What does a steady red circle mean?",
+  "img": "img/signal-red.png",
+  "choices": [
+   "Stop. Do not go until the light turns green",
+   "Slow down and proceed with caution",
+   "Stop, then go when it is safe, like a STOP sign",
+   "The light is about to turn green"
+  ],
+  "answer": 0,
+  "explain": "A steady red circle means \"stop.\" Do not go until the light turns green.",
+  "page": 81
+ },
+ {
+  "id": "signals-011",
+  "topic": "Signals & Markings",
+  "q": "You can make a right turn on a red light only after you:",
+  "img": null,
+  "choices": [
+   "Slow down and check for traffic",
+   "Sound your horn",
+   "Come to a complete stop and yield to pedestrians or other vehicles in your path",
+   "Wait for the light to turn yellow"
+  ],
+  "answer": 2,
+  "explain": "You can turn right on red only after a complete stop and yielding to pedestrians or other vehicles in your path, unless a NO TURN ON RED sign is posted.",
+  "page": 81
+ },
+ {
+  "id": "signals-012",
+  "topic": "Signals & Markings",
+  "q": "When can you turn left on a red light?",
+  "img": null,
+  "choices": [
+   "Never",
+   "When driving on a one-way street and turning left onto another one-way street",
+   "Whenever there is no oncoming traffic",
+   "Only between midnight and 6 AM"
+  ],
+  "answer": 1,
+  "explain": "You can turn left on red when driving on a one-way street and turning left onto another one-way street, after you stop and yield to pedestrians and other vehicles.",
+  "page": 81
+ },
+ {
+  "id": "signals-013",
+  "topic": "Signals & Markings",
+  "q": "What does a steady red arrow mean?",
+  "img": "img/signal-red-arrow.png",
+  "choices": [
+   "Turn in the direction of the arrow without stopping",
+   "Turns in the direction of the arrow are protected",
+   "Proceed with caution in the direction of the arrow",
+   "The same as a steady red circle, but only for vehicles going in the direction of the arrow"
+  ],
+  "answer": 3,
+  "explain": "A steady red arrow means the same as a steady red circle, but only applies to vehicles going in the direction of the arrow.",
+  "page": 81
+ },
+ {
+  "id": "signals-014",
+  "topic": "Signals & Markings",
+  "q": "A flashing red circle means the same as:",
+  "img": "img/signal-flashing-red.png",
+  "choices": [
+   "A STOP sign",
+   "A YIELD sign",
+   "A steady yellow light",
+   "A flashing yellow light"
+  ],
+  "answer": 0,
+  "explain": "A flashing red circle means the same as a STOP sign. Come to a complete stop and proceed when it is safe.",
+  "page": 81
+ },
+ {
+  "id": "signals-015",
+  "topic": "Signals & Markings",
+  "q": "You must stop at a flashing red light and there is no stop line or crosswalk. Where must you stop?",
+  "img": null,
+  "choices": [
+   "Inside the intersection",
+   "Exactly 50 feet before the intersection",
+   "As close to the intersection as needed to see traffic in both directions",
+   "You do not need to stop if no lines are painted"
+  ],
+  "answer": 2,
+  "explain": "If there are no lines, you must stop as close to the intersection as needed to see traffic in both directions.",
+  "page": 81
+ },
+ {
+  "id": "signals-016",
+  "topic": "Signals & Markings",
+  "q": "What does a steady yellow circle mean?",
+  "img": "img/signal-yellow.png",
+  "choices": [
+   "Speed up to get through the intersection",
+   "The light is changing from green to red; you must stop if it is safe",
+   "Proceed with caution; the light will stay yellow",
+   "Stop and then go when it is safe"
+  ],
+  "answer": 1,
+  "explain": "A steady yellow circle means the signal is changing from green to red. You must stop if it is safe.",
+  "page": 81
+ },
+ {
+  "id": "signals-017",
+  "topic": "Signals & Markings",
+  "q": "What does a flashing yellow circle mean?",
+  "img": "img/signal-flashing-yellow.png",
+  "choices": [
+   "Come to a complete stop",
+   "The signal is changing from green to red",
+   "Pedestrians have the right-of-way only",
+   "Warning: proceed with caution and stay alert"
+  ],
+  "answer": 3,
+  "explain": "A flashing yellow circle is a warning. Proceed with caution, stay alert, and look both ways when crossing an intersection.",
+  "page": 81
+ },
+ {
+  "id": "signals-018",
+  "topic": "Signals & Markings",
+  "q": "What does this flashing yellow arrow mean?",
+  "img": "img/signal-flashing-yellow-arrow.png",
+  "choices": [
+   "You may turn left when there is an adequate gap in oncoming traffic and no pedestrians in your path",
+   "Oncoming traffic is stopped, so you may turn freely",
+   "Left turns are not allowed",
+   "You must stop and wait for a green light"
+  ],
+  "answer": 0,
+  "explain": "A flashing yellow arrow lets you turn in the direction of the arrow when oncoming traffic has a green light but there is a break in traffic. Make sure there is an adequate gap and no pedestrians.",
+  "page": 81
+ },
+ {
+  "id": "signals-019",
+  "topic": "Signals & Markings",
+  "q": "When you see a steady green circle, you must first:",
+  "img": "img/signal-green.png",
+  "choices": [
+   "Stop completely before entering",
+   "Yield to other vehicles, bicycles, or pedestrians in the road",
+   "Sound your horn",
+   "Wait for the car behind you to stop"
+  ],
+  "answer": 1,
+  "explain": "A steady green circle means \"go,\" but first you must yield to other vehicles, bicycles, or pedestrians in the road. Never block an intersection.",
+  "page": 81
+ },
+ {
+  "id": "signals-020",
+  "topic": "Signals & Markings",
+  "q": "If you are turning left on a steady green light, you must:",
+  "img": null,
+  "choices": [
+   "Go before oncoming traffic moves",
+   "Turn from the right lane",
+   "Yield to oncoming traffic",
+   "Flash your headlights"
+  ],
+  "answer": 2,
+  "explain": "If you are turning left on a steady green light, you must yield to oncoming traffic.",
+  "page": 82
+ },
+ {
+  "id": "signals-021",
+  "topic": "Signals & Markings",
+  "q": "What does a green arrow mean?",
+  "img": "img/signal-green-arrow.png",
+  "choices": [
+   "You must yield to oncoming traffic before turning",
+   "Turning is not allowed",
+   "The light is about to turn red",
+   "You can make a \"protected\" turn in the direction of the arrow"
+  ],
+  "answer": 3,
+  "explain": "A green arrow means you can make a \"protected\" turn in the direction of the arrow; pedestrians and oncoming vehicles should be stopped for red lights.",
+  "page": 82
+ },
+ {
+  "id": "signals-022",
+  "topic": "Signals & Markings",
+  "q": "If traffic signals are blacked out and not functioning, you should:",
+  "img": null,
+  "choices": [
+   "Proceed as though there is a stop sign in all directions",
+   "Drive through without stopping if you are on the larger road",
+   "Wait until the signals are repaired",
+   "Treat it as a green light"
+  ],
+  "answer": 0,
+  "explain": "If signals are blacked out and not functioning, be cautious and proceed as though there is a stop sign in all directions. Go when it is safe.",
+  "page": 82
+ },
+ {
+  "id": "signals-023",
+  "topic": "Signals & Markings",
+  "q": "At a Pedestrian Hybrid Beacon like this one, when the top two red lights are solid, you must:",
+  "img": "img/hybrid-beacon.png",
+  "choices": [
+   "Slow down",
+   "Prepare to stop",
+   "Stop for pedestrians",
+   "Proceed with caution"
+  ],
+  "answer": 2,
+  "explain": "When the top two red lights are solid, you must stop for pedestrians. A flashing bottom yellow means slow down; a solid yellow means prepare to stop.",
+  "page": 82
+ },
+ {
+  "id": "signals-024",
+  "topic": "Signals & Markings",
+  "q": "When a Rectangular Rapid Flashing Beacon at a crosswalk is flashing, you must:",
+  "img": null,
+  "choices": [
+   "Speed up to clear the crosswalk",
+   "Stop for pedestrians",
+   "Honk to warn pedestrians",
+   "Proceed, because the beacon only applies to bicyclists"
+  ],
+  "answer": 1,
+  "explain": "Rectangular Rapid Flashing Beacons are activated by pedestrians. You must stop for pedestrians when the beacon is flashing.",
+  "page": 82
+ },
+ {
+  "id": "signals-025",
+  "topic": "Signals & Markings",
+  "q": "A pedestrian is already in the crosswalk when this countdown signal reaches zero. Who has the right-of-way?",
+  "img": "img/ped-countdown.png",
+  "choices": [
+   "Turning vehicles",
+   "Vehicles with a green light",
+   "Whoever arrived first",
+   "The pedestrian"
+  ],
+  "answer": 3,
+  "explain": "Pedestrians who are already in the crosswalk when the countdown reaches zero have the right-of-way.",
+  "page": 82
+ },
+ {
+  "id": "signals-026",
+  "topic": "Signals & Markings",
+  "q": "A pedestrian sees this signal. What should the pedestrian do?",
+  "img": "img/ped-dont-walk.png",
+  "choices": [
+   "Not begin to cross; if already in the crosswalk, finish crossing",
+   "Begin crossing quickly",
+   "Stop in the middle of the crosswalk",
+   "Push the button and cross immediately"
+  ],
+  "answer": 0,
+  "explain": "When DON'T WALK is shown, you should not begin to cross. If you are already in the crosswalk, you should finish crossing.",
+  "page": 83
+ },
+ {
+  "id": "signals-027",
+  "topic": "Signals & Markings",
+  "q": "What do broken white lines like these mean?",
+  "img": "img/broken-white.png",
+  "choices": [
+   "They separate traffic moving in opposite directions",
+   "Passing is not allowed",
+   "They separate lanes traveling in the same direction; you may cross when changing lanes after signaling, when safe",
+   "They mark a bicycle lane"
+  ],
+  "answer": 2,
+  "explain": "Broken white lines separate lanes traveling in the same direction. Once you have signaled and it is safe, you may cross this line to change lanes.",
+  "page": 89
+ },
+ {
+  "id": "signals-028",
+  "topic": "Signals & Markings",
+  "q": "A solid white line separates two lanes of traffic going in the same direction. You should:",
+  "img": null,
+  "choices": [
+   "Cross it freely to change lanes",
+   "Not cross it unless you need to avoid danger",
+   "Cross it only to pass",
+   "Treat it as a yellow center line"
+  ],
+  "answer": 1,
+  "explain": "You can travel on both sides of a solid white line (except the shoulder), but you should not cross it unless you need to avoid danger.",
+  "page": 90
+ },
+ {
+  "id": "signals-029",
+  "topic": "Signals & Markings",
+  "q": "What does a broken yellow line like this mean?",
+  "img": "img/broken-yellow.png",
+  "choices": [
+   "Lanes moving in the same direction; change lanes freely",
+   "No passing in either direction",
+   "The left edge of a one-way street",
+   "Lanes moving in opposite directions; you may cross it temporarily to pass when it is safe"
+  ],
+  "answer": 3,
+  "explain": "A broken yellow line separates traffic moving in opposite directions. Stay to the right, and cross it temporarily to pass only when it is safe.",
+  "page": 90
+ },
+ {
+  "id": "signals-030",
+  "topic": "Signals & Markings",
+  "q": "You are driving the car in the bottom lane (moving to the right). The broken yellow line is closer to you. What may you do?",
+  "img": "img/solid-broken-yellow.png",
+  "choices": [
+   "Cross the lines to pass another vehicle when it is safe to do so",
+   "Never cross the lines",
+   "Cross the lines only to make a U-turn",
+   "Drive on the center lines"
+  ],
+  "answer": 0,
+  "explain": "If the broken line is closer to you, you can cross the line to pass another vehicle only when it is safe to do so.",
+  "page": 90
+ },
+ {
+  "id": "signals-031",
+  "topic": "Signals & Markings",
+  "q": "You are driving the car in the top lane (moving to the left). The solid yellow line is closer to you. What may you do?",
+  "img": "img/solid-broken-yellow.png",
+  "choices": [
+   "Cross the lines to pass when it is safe",
+   "Cross the lines to pass only during the day",
+   "You cannot cross the lines to pass",
+   "Cross the lines if the car ahead is slow"
+  ],
+  "answer": 2,
+  "explain": "If the solid yellow line is closer to you, you cannot cross the lines.",
+  "page": 90
+ },
+ {
+  "id": "signals-032",
+  "topic": "Signals & Markings",
+  "q": "When may you cross double solid yellow lines like these?",
+  "img": "img/double-yellow.png",
+  "choices": [
+   "When passing a slow vehicle",
+   "When turning left, if it is safe",
+   "Never, under any circumstances",
+   "Whenever there is no oncoming traffic"
+  ],
+  "answer": 1,
+  "explain": "Two solid yellow lines prohibit crossing to pass. You may not cross them unless turning left when it is safe to do so.",
+  "page": 90
+ },
+ {
+  "id": "signals-033",
+  "topic": "Signals & Markings",
+  "q": "When you see this Shared Lane Marking (sharrow) on the road, you must:",
+  "img": "img/sharrow.png",
+  "choices": [
+   "Stay out of the lane at all times",
+   "Use the lane only for turning",
+   "Expect a bus stop ahead",
+   "Look out for bicyclists and leave them enough space when passing"
+  ],
+  "answer": 3,
+  "explain": "When you see a Shared Lane Marking, you must look out for bicyclists and make sure you leave them enough space when passing.",
+  "page": 91
+ },
+ {
+  "id": "signals-034",
+  "topic": "Signals & Markings",
+  "q": "This symbol marks a bicycle lane. When may motor vehicles drive in a bicycle lane?",
+  "img": "img/bike-lane-symbol.png",
+  "choices": [
+   "Only when turning on or off the road",
+   "Whenever no bicyclists are present",
+   "When traffic is heavy",
+   "Any time during the day"
+  ],
+  "answer": 0,
+  "explain": "Bicycle lanes are intended for bicyclists. Motor vehicles may only drive in them when turning on or off the road, and must look carefully for bicyclists first.",
+  "page": 91
+ },
+ {
+  "id": "signals-035",
+  "topic": "Signals & Markings",
+  "q": "What is this pavement marking?",
+  "img": "img/yield-line.png",
+  "choices": [
+   "A speed hump warning",
+   "A crosswalk",
+   "A YIELD line",
+   "A no-passing zone"
+  ],
+  "answer": 2,
+  "explain": "An intersection with a yield sign may have a YIELD line painted across it. It looks like a series of triangles painted next to each other.",
+  "page": 91
+ },
+ {
+  "id": "signals-036",
+  "topic": "Signals & Markings",
+  "q": "An intersection with a stop sign or traffic signal may have this solid white line painted across it. When required to stop, you must stop:",
+  "img": "img/stop-line.png",
+  "choices": [
+   "On top of the line",
+   "Behind the line",
+   "Past the line, at the edge of the intersection",
+   "Only if a pedestrian is present"
+  ],
+  "answer": 1,
+  "explain": "You must stop behind the stop lines, yield lines, and crosswalk lines if required by a stop/yield sign, traffic signal, or pedestrian in the crosswalk.",
+  "page": 92
+ },
+ {
+  "id": "signals-037",
+  "topic": "Signals & Markings",
+  "q": "Besides guiding pedestrians across the road, what does a painted crosswalk tell drivers?",
+  "img": "img/crosswalk.png",
+  "choices": [
+   "Parking is allowed next to it",
+   "Bicycles must dismount",
+   "Drivers have the right-of-way",
+   "Pedestrians may be crossing the road"
+  ],
+  "answer": 3,
+  "explain": "A crosswalk guides pedestrians from one side of the road to the other and also warns drivers that pedestrians may be crossing.",
+  "page": 92
+ },
+ {
+  "id": "signals-038",
+  "topic": "Signals & Markings",
+  "q": "You cannot drive over or park a motor vehicle on a channelizing island unless:",
+  "img": null,
+  "choices": [
+   "Directed to do so by a police officer",
+   "Traffic is heavy",
+   "It is painted, not raised",
+   "You are making a U-turn"
+  ],
+  "answer": 0,
+  "explain": "You cannot drive over or park on any channelizing island, unless directed to do so by a police officer.",
+  "page": 92
+ },
+ {
+  "id": "signals-039",
+  "topic": "Signals & Markings",
+  "q": "What does this hand signal mean?",
+  "img": "img/hand-left.png",
+  "choices": [
+   "Right turn",
+   "Slow or stop",
+   "Left turn",
+   "Pull over"
+  ],
+  "answer": 2,
+  "explain": "An arm held straight out the driver's window signals a left turn.",
+  "page": 93
+ },
+ {
+  "id": "signals-040",
+  "topic": "Signals & Markings",
+  "q": "What does this hand signal mean?",
+  "img": "img/hand-right.png",
+  "choices": [
+   "Left turn",
+   "Right turn",
+   "Slow or stop",
+   "Go ahead and pass"
+  ],
+  "answer": 1,
+  "explain": "An arm bent up at the elbow signals a right turn.",
+  "page": 93
+ },
+ {
+  "id": "signals-041",
+  "topic": "Signals & Markings",
+  "q": "What does this hand signal mean?",
+  "img": "img/hand-stop.png",
+  "choices": [
+   "Left turn",
+   "Right turn",
+   "Pass me on the left",
+   "Slow or stop"
+  ],
+  "answer": 3,
+  "explain": "An arm bent down at the elbow signals slow or stop.",
+  "page": 93
+ },
+ {
+  "id": "signals-042",
+  "topic": "Signals & Markings",
+  "q": "When signaling, bicyclists may use:",
+  "img": null,
+  "choices": [
+   "Only the left arm",
+   "Only the right arm",
+   "Either arm",
+   "Only electronic signals"
+  ],
+  "answer": 2,
+  "explain": "Bicyclists may use either arm to signal.",
+  "page": 93
+ },
+ {
+  "id": "signals-043",
+  "topic": "Signals & Markings",
+  "q": "What does this sign mean?",
+  "img": "img/no-parking-hours.png",
+  "choices": [
+   "You may park only between 8:30 AM and 5:30 PM",
+   "Parking is free between 8:30 AM and 5:30 PM",
+   "No parking allowed between 8:30 AM and 5:30 PM",
+   "Parking is limited to 9 hours"
+  ],
+  "answer": 2,
+  "explain": "This sign means no parking is allowed between the posted hours of 8:30 AM and 5:30 PM.",
+  "page": 111
+ },
+ {
+  "id": "signals-044",
+  "topic": "Signals & Markings",
+  "q": "What does this sign mean?",
+  "img": "img/one-hour-parking.png",
+  "choices": [
+   "No parking from 9 AM to 7 PM",
+   "You may park for up to one hour between 9 AM and 7 PM",
+   "Parking is allowed only after 7 PM",
+   "You may park for one hour at any time"
+  ],
+  "answer": 1,
+  "explain": "This sign limits parking to one hour between 9 AM and 7 PM.",
+  "page": 111
+ },
+ {
+  "id": "signals-045",
+  "topic": "Signals & Markings",
+  "q": "A street has a RESIDENT PERMIT PARKING ONLY sign. You may park there only if you:",
+  "img": null,
+  "choices": [
+   "Park for less than 15 minutes",
+   "Leave your hazard lights on",
+   "Pay the parking meter",
+   "Have a permit or a special visitor's placard"
+  ],
+  "answer": 3,
+  "explain": "On streets with RESIDENT PERMIT PARKING ONLY signs, you may not park without a permit or a special visitor's placard.",
+  "page": 111
+ },
+ {
+  "id": "license-001",
+  "topic": "Permits & JOL",
+  "q": "A Class D license allows you to operate:",
+  "img": null,
+  "choices": [
+   "Motorcycles",
+   "Passenger vehicles, vans, and small trucks",
+   "Large trucks and buses",
+   "Vehicles designed to carry 16 or more passengers"
+  ],
+  "answer": 1,
+  "explain": "The Class D license, the most common, is for passenger vehicles, vans, and small trucks. Class M is for motorcycles; Classes A, B, and C are commercial licenses.",
+  "page": 1
+ },
+ {
+  "id": "license-002",
+  "topic": "Permits & JOL",
+  "q": "What is the minimum age to apply for a Class D learner's permit?",
+  "img": null,
+  "choices": [
+   "15",
+   "15 1/2",
+   "16 1/2",
+   "16"
+  ],
+  "answer": 3,
+  "explain": "You must be at least 16 years old to apply for a Class D or M learner's permit.",
+  "page": 15
+ },
+ {
+  "id": "license-003",
+  "topic": "Permits & JOL",
+  "q": "You can obtain a learner's permit at 16, but you may not receive a Class D driver's license until you are at least:",
+  "img": null,
+  "choices": [
+   "16 1/2",
+   "16",
+   "17",
+   "18"
+  ],
+  "answer": 0,
+  "explain": "You may not receive a Class D license until you are at least 16 1/2, have held your permit in good standing for six consecutive months, and have completed an RMV-approved driver education program.",
+  "page": 3
+ },
+ {
+  "id": "license-004",
+  "topic": "Permits & JOL",
+  "q": "A learner's permit holder must be accompanied by a licensed operator who is at least:",
+  "img": null,
+  "choices": [
+   "18 years old",
+   "25 years old",
+   "21 years old",
+   "16 1/2 years old"
+  ],
+  "answer": 2,
+  "explain": "With a Class D learner's permit you must be accompanied by a licensed operator who is at least 21 years old.",
+  "page": 18
+ },
+ {
+  "id": "license-005",
+  "topic": "Permits & JOL",
+  "q": "The licensed driver supervising a learner's permit holder must have at least:",
+  "img": null,
+  "choices": [
+   "Six months of driving experience",
+   "Two years of driving experience",
+   "One year of driving experience",
+   "Three years of driving experience"
+  ],
+  "answer": 2,
+  "explain": "The supervising driver must be at least 21, hold a valid license from Massachusetts or another state, and have at least one year of driving experience.",
+  "page": 18
+ },
+ {
+  "id": "license-006",
+  "topic": "Permits & JOL",
+  "q": "When you drive with a Class D learner's permit, where must the licensed operator accompanying you sit?",
+  "img": null,
+  "choices": [
+   "In the passenger seat next to you",
+   "In the seat directly behind you",
+   "Anywhere in the vehicle",
+   "In any rear seat"
+  ],
+  "answer": 0,
+  "explain": "The licensed operator must occupy the passenger seat next to you.",
+  "page": 18
+ },
+ {
+  "id": "license-007",
+  "topic": "Permits & JOL",
+  "q": "If you are under 18 and have a learner's permit, you may not drive between ___ unless accompanied by a parent or legal guardian.",
+  "img": null,
+  "choices": [
+   "12:30 a.m. and 5:00 a.m.",
+   "11:00 p.m. and 5:00 a.m.",
+   "1:00 a.m. and 4:00 a.m.",
+   "12:00 a.m. and 5:00 a.m."
+  ],
+  "answer": 3,
+  "explain": "A permit holder under 18 may not drive between 12:00 a.m. and 5:00 a.m. unless accompanied by a parent or legal guardian. (12:30 a.m. is the JOL night restriction.)",
+  "page": 18
+ },
+ {
+  "id": "license-008",
+  "topic": "Permits & JOL",
+  "q": "If you are under 18 with a learner's permit, who must be with you to drive between 12:00 a.m. and 5:00 a.m.?",
+  "img": null,
+  "choices": [
+   "Any licensed driver who is at least 21 years old",
+   "A parent or legal guardian who is a validly licensed operator with at least one year of driving experience",
+   "Any licensed driver who is at least 18 years old",
+   "No one; permit holders may drive alone at night"
+  ],
+  "answer": 1,
+  "explain": "Between 12:00 a.m. and 5:00 a.m. a permit holder under 18 must be accompanied by a parent or legal guardian who is a validly licensed operator with at least one year of driving experience.",
+  "page": 18
+ },
+ {
+  "id": "license-009",
+  "topic": "Permits & JOL",
+  "q": "A Massachusetts learner's permit is valid for up to:",
+  "img": null,
+  "choices": [
+   "One year",
+   "Two years",
+   "Six months",
+   "Five years"
+  ],
+  "answer": 1,
+  "explain": "A permit is valid up to two years. If it expires, you must re-take the learner's permit exam.",
+  "page": 15
+ },
+ {
+  "id": "license-010",
+  "topic": "Permits & JOL",
+  "q": "You must carry your learner's permit whenever you drive until you:",
+  "img": null,
+  "choices": [
+   "Turn 18",
+   "Finish driver's education",
+   "Have held the permit for six months",
+   "Earn a Junior Operator's License or a full driver's license"
+  ],
+  "answer": 3,
+  "explain": "You must carry your learner's permit whenever you drive until you earn a Junior Operator's License or a full driver's license.",
+  "page": 18
+ },
+ {
+  "id": "license-011",
+  "topic": "Permits & JOL",
+  "q": "With a Class D learner's permit, you may drive in another state:",
+  "img": null,
+  "choices": [
+   "As long as doing so does not violate that state's laws",
+   "Never; a permit is only valid in Massachusetts",
+   "Only if a parent is in the vehicle",
+   "Only after holding the permit for six months"
+  ],
+  "answer": 0,
+  "explain": "With a Class D or M learner's permit, you may operate motor vehicles in another state as long as doing so does not violate that state's laws.",
+  "page": 18
+ },
+ {
+  "id": "license-012",
+  "topic": "Permits & JOL",
+  "q": "A driver is considered a Junior Operator if they are between the ages of:",
+  "img": null,
+  "choices": [
+   "16 and 18",
+   "16 and 21",
+   "16 1/2 and 18",
+   "18 and 21"
+  ],
+  "answer": 2,
+  "explain": "Any motor vehicle operator or motorcyclist between the ages of 16 1/2 and 18 is considered a Junior Operator.",
+  "page": 9
+ },
+ {
+  "id": "license-013",
+  "topic": "Permits & JOL",
+  "q": "If you are under 18, how long must you hold a valid learner's permit before you can take the road test?",
+  "img": null,
+  "choices": [
+   "At least 90 days",
+   "At least three months",
+   "At least six consecutive months",
+   "At least one year"
+  ],
+  "answer": 2,
+  "explain": "To obtain a JOL you must have a valid learner's permit for at least six consecutive months before taking the road test.",
+  "page": 9
+ },
+ {
+  "id": "license-014",
+  "topic": "Permits & JOL",
+  "q": "If your learner's permit is suspended during the six months you must hold it before the road test:",
+  "img": null,
+  "choices": [
+   "The six months start over when the suspension is lifted",
+   "The time you were suspended still counts toward the six months",
+   "You continue from where you left off when the suspension ends",
+   "You may take the road test as soon as the suspension ends"
+  ],
+  "answer": 0,
+  "explain": "Any suspension invalidates the permit, and the six months start to run anew when the suspension is lifted.",
+  "page": 10
+ },
+ {
+  "id": "license-015",
+  "topic": "Permits & JOL",
+  "q": "If you are under 18, you will NOT be allowed to take the road test if, during the six months before you apply, you have:",
+  "img": null,
+  "choices": [
+   "Driven in another state with your permit",
+   "Practiced driving at night with a parent",
+   "Taken your learner's permit exam online",
+   "Had an at-fault crash or a moving violation"
+  ],
+  "answer": 3,
+  "explain": "Applicants under 18 need a clean driving record for six consecutive months. Surchargeable incidents such as at-fault crashes or moving violations block the road test.",
+  "page": 22
+ },
+ {
+  "id": "license-016",
+  "topic": "Permits & JOL",
+  "q": "An RMV-approved driver education program includes how many hours of classroom instruction?",
+  "img": null,
+  "choices": [
+   "12 hours",
+   "30 hours",
+   "20 hours",
+   "40 hours"
+  ],
+  "answer": 1,
+  "explain": "Driver education includes 30 hours of classroom instruction, 12 hours of behind-the-wheel training, and six hours of observing other student drivers.",
+  "page": 10
+ },
+ {
+  "id": "license-017",
+  "topic": "Permits & JOL",
+  "q": "An RMV-approved driver education program includes how many hours of in-car, behind-the-wheel training?",
+  "img": null,
+  "choices": [
+   "6 hours",
+   "12 hours",
+   "30 hours",
+   "40 hours"
+  ],
+  "answer": 1,
+  "explain": "Driver education includes 12 hours of in-car, behind-the-wheel training, along with 30 hours of classroom instruction.",
+  "page": 10
+ },
+ {
+  "id": "license-018",
+  "topic": "Permits & JOL",
+  "q": "To get a JOL, in addition to driver's education, you must complete at least how many hours of supervised driving, certified by a parent or guardian?",
+  "img": null,
+  "choices": [
+   "12 hours",
+   "20 hours",
+   "60 hours",
+   "40 hours"
+  ],
+  "answer": 3,
+  "explain": "You must complete at least an additional 40 hours of supervised, behind-the-wheel driving, shown by a certified statement from a parent or guardian.",
+  "page": 10
+ },
+ {
+  "id": "license-019",
+  "topic": "Permits & JOL",
+  "q": "The RMV will accept how many hours of parent-supervised driving if the applicant completed a driver skills development program?",
+  "img": null,
+  "choices": [
+   "30 hours",
+   "10 hours",
+   "12 hours",
+   "20 hours"
+  ],
+  "answer": 0,
+  "explain": "The RMV will accept 30 hours of supervised driving (instead of 40) if the applicant completed a driver skills development program.",
+  "page": 10
+ },
+ {
+  "id": "license-020",
+  "topic": "Permits & JOL",
+  "q": "For a JOL applicant, a parent or guardian must participate in how many hours of instruction on the driver's education curriculum?",
+  "img": null,
+  "choices": [
+   "Four hours",
+   "Six hours",
+   "Two hours",
+   "Twelve hours"
+  ],
+  "answer": 2,
+  "explain": "A parent or guardian must participate in two hours of instruction on the driver's education curriculum, unless they have participated within the past five years.",
+  "page": 10
+ },
+ {
+  "id": "license-021",
+  "topic": "Permits & JOL",
+  "q": "During the first six months after receiving your JOL, you may not drive with a passenger under 18 (other than an immediate family member) unless:",
+  "img": null,
+  "choices": [
+   "The passenger also has a learner's permit",
+   "You are driving during daylight hours",
+   "You are accompanied by a licensed driver who is at least 21, has at least one year of experience, and sits beside you",
+   "The passenger's parent has given written permission"
+  ],
+  "answer": 2,
+  "explain": "For the first six months, a JOL holder may not carry passengers under 18 (other than family) unless accompanied by a licensed driver at least 21 with one year of experience sitting beside them.",
+  "page": 10
+ },
+ {
+  "id": "license-022",
+  "topic": "Permits & JOL",
+  "q": "The JOL passenger restriction is lifted when:",
+  "img": null,
+  "choices": [
+   "You complete the six-month period or turn 18, whichever comes first",
+   "You turn 18, and not before",
+   "You have held your JOL for one year",
+   "You complete the six-month period or turn 18, whichever comes last"
+  ],
+  "answer": 0,
+  "explain": "The passenger restriction is lifted once you complete the six-month period or reach age 18, whichever occurs first.",
+  "page": 10
+ },
+ {
+  "id": "license-023",
+  "topic": "Permits & JOL",
+  "q": "If your JOL is suspended during the six-month passenger restriction period, what happens to the restriction period?",
+  "img": null,
+  "choices": [
+   "It keeps running, so it may end while you are suspended",
+   "It is canceled once your JOL is reinstated",
+   "It starts over from the beginning when your JOL is reinstated",
+   "It stops temporarily, and you must finish the remaining time after your JOL is reinstated"
+  ],
+  "answer": 3,
+  "explain": "The six-month passenger restriction stops running during any suspension. When reinstated, you must complete the remainder, unless you have already turned 18.",
+  "page": 10
+ },
+ {
+  "id": "license-024",
+  "topic": "Permits & JOL",
+  "q": "As the holder of a JOL, you may not drive between ___ unless accompanied by a parent or legal guardian.",
+  "img": null,
+  "choices": [
+   "12:00 a.m. and 5:00 a.m.",
+   "12:30 a.m. and 5:00 a.m.",
+   "11:00 p.m. and 6:00 a.m.",
+   "1:00 a.m. and 4:00 a.m."
+  ],
+  "answer": 1,
+  "explain": "A JOL holder may not operate a motor vehicle between 12:30 a.m. and 5:00 a.m. unless accompanied by a parent or legal guardian.",
+  "page": 10
+ },
+ {
+  "id": "license-025",
+  "topic": "Permits & JOL",
+  "q": "A Junior Operator found driving in violation of the night restriction may be charged with:",
+  "img": null,
+  "choices": [
+   "Operating to endanger",
+   "Operating a motor vehicle without being licensed",
+   "Speeding",
+   "Failure to yield"
+  ],
+  "answer": 1,
+  "explain": "Violating the JOL night restriction can bring a charge of operating a motor vehicle without being licensed, which is a criminal violation.",
+  "page": 11
+ },
+ {
+  "id": "license-026",
+  "topic": "Permits & JOL",
+  "q": "A Junior Operator's license will be suspended for ___ for a first violation of the passenger or night restriction.",
+  "img": null,
+  "choices": [
+   "30 days",
+   "90 days",
+   "180 days",
+   "60 days"
+  ],
+  "answer": 3,
+  "explain": "Violating the passenger or night restriction brings a 60-day suspension for a first offense, 180 days for a second, and one year for subsequent offenses.",
+  "page": 11
+ },
+ {
+  "id": "license-027",
+  "topic": "Permits & JOL",
+  "q": "A Junior Operator's license will be suspended for ___ for a second violation of the passenger or night restriction.",
+  "img": null,
+  "choices": [
+   "180 days",
+   "60 days",
+   "90 days",
+   "Three years"
+  ],
+  "answer": 0,
+  "explain": "A second passenger or night restriction violation brings a 180-day suspension and requires a Driver Attitudinal Retraining course.",
+  "page": 11
+ },
+ {
+  "id": "license-028",
+  "topic": "Permits & JOL",
+  "q": "For a second or subsequent violation of the JOL passenger or night restriction, you must also complete:",
+  "img": null,
+  "choices": [
+   "40 more hours of supervised driving",
+   "A new driver education program",
+   "A Driver Attitudinal Retraining course",
+   "A first aid and CPR course"
+  ],
+  "answer": 2,
+  "explain": "For a second or subsequent offense, you must complete a Driver Attitudinal Retraining course in addition to the suspension.",
+  "page": 11
+ },
+ {
+  "id": "license-029",
+  "topic": "Permits & JOL",
+  "q": "A Junior Operator's license will be suspended for ___ for a first speeding offense.",
+  "img": null,
+  "choices": [
+   "30 days",
+   "60 days",
+   "90 days",
+   "One year"
+  ],
+  "answer": 2,
+  "explain": "A JOL holder is suspended for 90 days for a first speeding offense and one year for a subsequent offense.",
+  "page": 11
+ },
+ {
+  "id": "license-030",
+  "topic": "Permits & JOL",
+  "q": "A Junior Operator's license will be suspended for ___ for a first drag racing offense.",
+  "img": null,
+  "choices": [
+   "One year",
+   "90 days",
+   "180 days",
+   "Three years"
+  ],
+  "answer": 0,
+  "explain": "A JOL holder faces a one-year suspension for a first drag racing offense and three years for a subsequent offense.",
+  "page": 11
+ },
+ {
+  "id": "license-031",
+  "topic": "Permits & JOL",
+  "q": "If you are under 18 and commit certain driving offenses involving alcohol or drugs, your license will be suspended for an additional:",
+  "img": null,
+  "choices": [
+   "60 days",
+   "90 days",
+   "180 days",
+   "One year"
+  ],
+  "answer": 3,
+  "explain": "Drivers under 18 are suspended for one year (180 days if age 18 to 21) when alcohol or drugs were involved, in addition to any court penalty.",
+  "page": 11
+ },
+ {
+  "id": "license-032",
+  "topic": "Permits & JOL",
+  "q": "A Junior Operator's license will be suspended for ___ for a first conviction for using a mobile electronic device while driving.",
+  "img": null,
+  "choices": [
+   "30 days",
+   "90 days",
+   "60 days",
+   "180 days"
+  ],
+  "answer": 2,
+  "explain": "A Junior Operator's first conviction for using a mobile electronic device brings a 60-day suspension, a $100 fine, a new learner's permit exam, a Driver Attitudinal Retraining course, and a new road test.",
+  "page": 64
+ },
+ {
+  "id": "license-033",
+  "topic": "Permits & JOL",
+  "q": "If you drive with a learner's permit without a licensed driver, your permit will be suspended for ___ for a first offense.",
+  "img": null,
+  "choices": [
+   "30 days",
+   "60 days",
+   "90 days",
+   "One year"
+  ],
+  "answer": 1,
+  "explain": "Driving without a licensed driver brings a 60-day permit suspension for a first offense, and all offenses require you to retake the learner's permit exam.",
+  "page": 63
+ },
+ {
+  "id": "license-034",
+  "topic": "Permits & JOL",
+  "q": "During your Class D road test, where must your sponsor sit?",
+  "img": null,
+  "choices": [
+   "In the front passenger seat",
+   "Anywhere in the vehicle",
+   "Outside the vehicle at the test site",
+   "In the seat behind you"
+  ],
+  "answer": 3,
+  "explain": "The examiner sits in the seat next to you; your sponsor must sit in the seat behind you.",
+  "page": 25
+ },
+ {
+  "id": "license-035",
+  "topic": "Permits & JOL",
+  "q": "If you fail a road test, how long must you wait before taking another test?",
+  "img": null,
+  "choices": [
+   "At least 14 days",
+   "At least 72 hours",
+   "At least 7 days",
+   "At least 30 days"
+  ],
+  "answer": 0,
+  "explain": "If you fail a road test or do not appear for your scheduled test, you must wait at least 14 days before taking another test.",
+  "page": 20
+ },
+ {
+  "id": "safety-001",
+  "topic": "Safety First",
+  "q": "In Massachusetts, who must wear a safety belt or sit in a child passenger restraint in a passenger motor vehicle?",
+  "img": null,
+  "choices": [
+   "Only the driver",
+   "Only front-seat passengers",
+   "Every person in the vehicle",
+   "Only passengers under 16"
+  ],
+  "answer": 2,
+  "explain": "Massachusetts law requires every person in a passenger motor vehicle to wear a safety belt or sit in a child passenger restraint.",
+  "page": 35
+ },
+ {
+  "id": "safety-002",
+  "topic": "Safety First",
+  "q": "Infants and small children must ride in a federally approved child passenger restraint until they:",
+  "img": null,
+  "choices": [
+   "Are at least 8 years old or at least 57 inches tall",
+   "Are at least 6 years old or at least 50 inches tall",
+   "Are at least 10 years old or at least 60 inches tall",
+   "Are at least 12 years old"
+  ],
+  "answer": 0,
+  "explain": "Children must ride in an approved child restraint until they are at least eight years old or at least fifty-seven inches tall.",
+  "page": 36
+ },
+ {
+  "id": "safety-003",
+  "topic": "Safety First",
+  "q": "A back-facing child safety seat should never be placed:",
+  "img": null,
+  "choices": [
+   "In the back middle seat",
+   "In the front passenger seat of a vehicle with a passenger-side air bag",
+   "Behind the driver's seat",
+   "In a vehicle made after 1966"
+  ],
+  "answer": 1,
+  "explain": "Never put a back-facing child safety seat in the front passenger seat if your vehicle has an air bag for that seat.",
+  "page": 36
+ },
+ {
+  "id": "safety-004",
+  "topic": "Safety First",
+  "q": "The safest place for a child to ride in a vehicle is:",
+  "img": null,
+  "choices": [
+   "The front passenger seat",
+   "The back seat behind the driver",
+   "The front seat with the air bag turned on",
+   "The back middle seat"
+  ],
+  "answer": 3,
+  "explain": "The safest place for a child to sit is in the back seat, and the back middle seat is best.",
+  "page": 36
+ },
+ {
+  "id": "safety-005",
+  "topic": "Safety First",
+  "q": "A lap belt should be worn:",
+  "img": null,
+  "choices": [
+   "High across the stomach",
+   "Loose so you can move freely",
+   "Low, tight, and flat over the hips",
+   "Twisted so it stays in place"
+  ],
+  "answer": 2,
+  "explain": "A lap belt should fit low, tight, and flat over the hips. It should not be twisted.",
+  "page": 37
+ },
+ {
+  "id": "safety-006",
+  "topic": "Safety First",
+  "q": "Which statement about air bags is true?",
+  "img": null,
+  "choices": [
+   "Air bags work with safety belts, not instead of them",
+   "If your car has air bags, you do not need a safety belt",
+   "Front air bags protect you in crashes from the side or back",
+   "Air bags work best if you sit close to the dashboard"
+  ],
+  "answer": 0,
+  "explain": "An air bag is made to work with safety belts, not instead of them. Front air bags are only made for head-on crashes.",
+  "page": 37
+ },
+ {
+  "id": "safety-007",
+  "topic": "Safety First",
+  "q": "It is illegal to wear headphones while driving. If you are 18 or older, you may use:",
+  "img": null,
+  "choices": [
+   "Headphones at a low volume",
+   "One earplug for use with a cell phone",
+   "Wireless earbuds in both ears",
+   "One earplug for listening to music"
+  ],
+  "answer": 1,
+  "explain": "It is illegal to wear headphones or any device that restricts your attention while driving. If you are 18 or older, you can use one earplug for use with a cell phone.",
+  "page": 39
+ },
+ {
+  "id": "safety-008",
+  "topic": "Safety First",
+  "q": "A driver 18 or older may hold and use a mobile phone only when the vehicle is:",
+  "img": null,
+  "choices": [
+   "Stopped at a red light",
+   "Stopped at a stop sign",
+   "Moving slowly in heavy traffic",
+   "Stationary and not located in a public travel lane"
+  ],
+  "answer": 3,
+  "explain": "Handheld device use is only allowed if the vehicle is stationary and not in a public travel lane. It is not allowed at red lights or stop signs.",
+  "page": 39
+ },
+ {
+  "id": "safety-009",
+  "topic": "Safety First",
+  "q": "A driver under 18 may use a mobile electronic device while driving only to:",
+  "img": null,
+  "choices": [
+   "Make a call in hands-free mode",
+   "Report an emergency",
+   "Read a text while stopped at a red light",
+   "Call a parent to say they are running late"
+  ],
+  "answer": 1,
+  "explain": "Drivers under 18 cannot use any mobile electronic device for any reason while driving. The only exception is reporting an emergency.",
+  "page": 40
+ },
+ {
+  "id": "safety-010",
+  "topic": "Safety First",
+  "q": "If you crash because you were using a mobile electronic device, you will:",
+  "img": null,
+  "choices": [
+   "Only receive a written warning",
+   "Have to take the learner's permit exam again",
+   "Face criminal charges and lose your license",
+   "Pay for the other driver's repairs, with no other penalty"
+  ],
+  "answer": 2,
+  "explain": "It is a crime to injure a person or damage property because of negligent driving. If you crash because you were using a mobile electronic device, you will face criminal charges and lose your license.",
+  "page": 40
+ },
+ {
+  "id": "safety-011",
+  "topic": "Safety First",
+  "q": "A big part of driving defensively is:",
+  "img": null,
+  "choices": [
+   "Always taking the right-of-way when it is yours",
+   "Relying on traffic signals at crosswalks",
+   "Keeping your eyes only on the vehicle directly ahead",
+   "Giving the right-of-way to prevent unsafe traffic situations"
+  ],
+  "answer": 3,
+  "explain": "Remember that right-of-way is something you give. A big part of driving defensively is giving the right-of-way to prevent unsafe traffic situations.",
+  "page": 41
+ },
+ {
+  "id": "safety-012",
+  "topic": "Safety First",
+  "q": "Using the \"three-second rule,\" if you reach the object before you finish counting to three, you should:",
+  "img": null,
+  "choices": [
+   "Slow down until there is enough distance between you and the vehicle ahead",
+   "Pass the vehicle ahead",
+   "Flash your headlights at the vehicle ahead",
+   "Keep the same speed"
+  ],
+  "answer": 0,
+  "explain": "If you reach the object before you count three, you are too close. Slow down until you have put enough distance between you and the other vehicle.",
+  "page": 43
+ },
+ {
+  "id": "safety-013",
+  "topic": "Safety First",
+  "q": "When following a motorcycle, you should keep a following distance of at least:",
+  "img": null,
+  "choices": [
+   "Two seconds",
+   "Three seconds",
+   "Four seconds",
+   "Ten seconds"
+  ],
+  "answer": 2,
+  "explain": "Keep more space behind a motorcycle: at least four seconds, compared to three seconds for other motor vehicles.",
+  "page": 43
+ },
+ {
+  "id": "safety-014",
+  "topic": "Safety First",
+  "q": "How much space should you keep between your vehicle and heavy equipment such as dump trucks or tractors?",
+  "img": null,
+  "choices": [
+   "At least two seconds",
+   "At least three seconds",
+   "At least four seconds",
+   "At least ten seconds"
+  ],
+  "answer": 3,
+  "explain": "Keep more space (at least ten seconds) between your vehicle and heavy equipment, for example dump trucks and tractors.",
+  "page": 43
+ },
+ {
+  "id": "safety-015",
+  "topic": "Safety First",
+  "q": "If a tailgater is behind you, you should:",
+  "img": null,
+  "choices": [
+   "Tap your brakes to warn the driver",
+   "Move to another lane or pull to the side of the road to let the tailgater pass",
+   "Speed up to get away from the tailgater",
+   "Slow down suddenly"
+  ],
+  "answer": 1,
+  "explain": "If a tailgater is behind you, move to another lane or pull to the side of the road to let the tailgater pass.",
+  "page": 43
+ },
+ {
+  "id": "safety-016",
+  "topic": "Safety First",
+  "q": "About how long does it take to react to a situation and step on the brake pedal?",
+  "img": null,
+  "choices": [
+   "One-quarter of a second",
+   "Three-quarters of a second",
+   "Two seconds",
+   "Three seconds"
+  ],
+  "answer": 1,
+  "explain": "It takes about three-quarters of a second to react to a situation and step on the brake pedal. This is called reaction time.",
+  "page": 44
+ },
+ {
+  "id": "safety-017",
+  "topic": "Safety First",
+  "q": "On a dry, level road, about how far does it take to react to a hazard and stop a vehicle traveling 60 mph?",
+  "img": null,
+  "choices": [
+   "104 feet",
+   "156 feet",
+   "292 feet, almost a whole football field",
+   "500 feet"
+  ],
+  "answer": 2,
+  "explain": "At 60 mph, it takes about 292 feet (almost a whole football field) to react to a hazard, step on the brake, and safely stop.",
+  "page": 44
+ },
+ {
+  "id": "safety-018",
+  "topic": "Safety First",
+  "q": "Compared to passenger vehicles, large trucks may need:",
+  "img": null,
+  "choices": [
+   "Two times the stopping distance",
+   "Half the stopping distance",
+   "The same stopping distance",
+   "Less stopping distance because of their larger brakes"
+  ],
+  "answer": 0,
+  "explain": "Large trucks may require two times the stopping distance of passenger vehicles, so give them plenty of room when pulling in front of them.",
+  "page": 45
+ },
+ {
+  "id": "safety-019",
+  "topic": "Safety First",
+  "q": "If your vehicle has antilock brakes, you should:",
+  "img": null,
+  "choices": [
+   "Pump the brakes in an emergency",
+   "Rest your foot on the brake pedal while driving",
+   "Use only the parking brake on wet roads",
+   "Never pump the brakes"
+  ],
+  "answer": 3,
+  "explain": "If your vehicle has antilock brakes, never pump the brakes. Also do not let your foot rest on the brake pedal (riding your brakes).",
+  "page": 45
+ },
+ {
+  "id": "safety-020",
+  "topic": "Safety First",
+  "q": "You should NOT use your horn to:",
+  "img": null,
+  "choices": [
+   "Warn pedestrians of possible trouble",
+   "Warn other drivers of possible trouble",
+   "Try to get a slower driver to move faster",
+   "Avoid a crash"
+  ],
+  "answer": 2,
+  "explain": "Use your horn to warn others of possible trouble and avoid crashes. Do not use it to show anger, hurry a slower driver, or get traffic moving in a jam.",
+  "page": 45
+ },
+ {
+  "id": "safety-021",
+  "topic": "Safety First",
+  "q": "You must use your headlights and taillights:",
+  "img": null,
+  "choices": [
+   "From sunset until sunrise",
+   "From one-half hour after sunset until one-half hour before sunrise",
+   "From one hour after sunset until one hour before sunrise",
+   "Only when street lights are not working"
+  ],
+  "answer": 1,
+  "explain": "You must use your headlights and taillights from one-half hour after sunset until one-half hour before sunrise.",
+  "page": 45
+ },
+ {
+  "id": "safety-022",
+  "topic": "Safety First",
+  "q": "Whenever you use your windshield wipers, you must:",
+  "img": null,
+  "choices": [
+   "Turn on your headlights and taillights",
+   "Turn on your daytime running lights",
+   "Turn on your emergency flashers",
+   "Turn on your high beams"
+  ],
+  "answer": 0,
+  "explain": "The law requires you to use your headlights and taillights whenever you use your windshield wipers. Daytime running lights are not sufficient.",
+  "page": 45
+ },
+ {
+  "id": "safety-023",
+  "topic": "Safety First",
+  "q": "If your vehicle breaks down, you should:",
+  "img": null,
+  "choices": [
+   "Stay in your travel lane and change the tire quickly",
+   "Leave the vehicle in the lane and walk along the road for help",
+   "Turn off all lights so you do not distract other drivers",
+   "Use your emergency lights and move the vehicle as far to the side of the road as you can"
+  ],
+  "answer": 3,
+  "explain": "Use emergency lights when your vehicle breaks down and move it as far to the side of the road as you can. Never change a flat tire in a traffic lane.",
+  "page": 45
+ },
+ {
+  "id": "safety-024",
+  "topic": "Safety First",
+  "q": "You must lower your high beam headlights to low beam when you are within ___ of an oncoming vehicle.",
+  "img": null,
+  "choices": [
+   "100 feet",
+   "200 feet",
+   "350 feet",
+   "500 feet"
+  ],
+  "answer": 3,
+  "explain": "You must switch to low beams within 500 feet of an oncoming vehicle and within 200 feet of a vehicle traveling ahead of you.",
+  "page": 46
+ },
+ {
+  "id": "safety-025",
+  "topic": "Safety First",
+  "q": "If a driver coming toward you does not switch from high beams to low beams, you should:",
+  "img": null,
+  "choices": [
+   "Turn on your high beams until the driver dims them",
+   "Stay to the right and do not turn on your high beams",
+   "Look straight at the oncoming headlights",
+   "Stop in your lane until the vehicle passes"
+  ],
+  "answer": 1,
+  "explain": "If the driver does not change to low beams, stay to the right and do not turn on your high beams. Do not look straight at headlights; look to the lower right side of your lane.",
+  "page": 46
+ },
+ {
+  "id": "safety-026",
+  "topic": "Safety First",
+  "q": "The ONLY true way to protect yourself from drowsy driving is to:",
+  "img": null,
+  "choices": [
+   "Drink coffee before you drive",
+   "Open the window and turn up the radio",
+   "Get enough sleep and not drive when you feel tired",
+   "Drive only on rural roads and highways"
+  ],
+  "answer": 2,
+  "explain": "The only true way to protect yourself from drowsy driving is to get enough sleep and not drive when you feel tired. Coffee and a nap help only for a short time.",
+  "page": 47
+ },
+ {
+  "id": "safety-027",
+  "topic": "Safety First",
+  "q": "Many roads are most slippery:",
+  "img": null,
+  "choices": [
+   "When rain first mixes with road dirt and oil",
+   "After several hours of steady rain",
+   "Once the rain has stopped and the road is drying",
+   "Only when the temperature is below freezing"
+  ],
+  "answer": 0,
+  "explain": "Slow down as soon as the rain starts. Many roads are most slippery when rain first mixes with road dirt and oil and forms a greasy film.",
+  "page": 47
+ },
+ {
+  "id": "safety-028",
+  "topic": "Safety First",
+  "q": "If your vehicle starts to hydroplane, you should:",
+  "img": null,
+  "choices": [
+   "Hit the brakes hard",
+   "Turn the steering wheel sharply",
+   "Speed up to regain traction",
+   "Slowly step off the gas pedal"
+  ],
+  "answer": 3,
+  "explain": "If your vehicle starts to hydroplane, you are driving too fast. Slowly step off the gas pedal. Never hit the brakes or turn suddenly.",
+  "page": 47
+ },
+ {
+  "id": "safety-029",
+  "topic": "Safety First",
+  "q": "When driving in fog, you should use:",
+  "img": null,
+  "choices": [
+   "Your high beam headlights",
+   "Your low beam headlights",
+   "Your parking lights only",
+   "No lights, to avoid glare"
+  ],
+  "answer": 1,
+  "explain": "In fog, use your low beam headlights to reduce glare.",
+  "page": 47
+ },
+ {
+  "id": "safety-030",
+  "topic": "Safety First",
+  "q": "In winter, you should keep your gas tank at least:",
+  "img": null,
+  "choices": [
+   "Half full",
+   "One-quarter full",
+   "Three-quarters full",
+   "Completely full"
+  ],
+  "answer": 0,
+  "explain": "Keep your gas tank at least half full to prevent the gas line from freezing.",
+  "page": 48
+ },
+ {
+  "id": "safety-031",
+  "topic": "Safety First",
+  "q": "In winter, bridges and highway overpasses:",
+  "img": null,
+  "choices": [
+   "Stay warmer than the rest of the road",
+   "Are salted first, so they are the safest part of the road",
+   "Freeze before the rest of the road because the ground does not insulate them",
+   "Only freeze at night"
+  ],
+  "answer": 2,
+  "explain": "Bridges and highway overpasses freeze before the rest of the road and can be very slippery, because the ground does not insulate them.",
+  "page": 48
+ },
+ {
+  "id": "safety-032",
+  "topic": "Safety First",
+  "q": "If you do not clear snow and ice from the roof, hood, and trunk of your vehicle before driving, you can be charged with:",
+  "img": null,
+  "choices": [
+   "Speeding",
+   "Negligent operation",
+   "Failure to yield",
+   "Nothing, as long as your windshield is clear"
+  ],
+  "answer": 1,
+  "explain": "Clear the roof, hood, and trunk so ice and snow do not blow into vehicles behind you. If you do not, you can be charged with negligent operation.",
+  "page": 48
+ },
+ {
+  "id": "safety-033",
+  "topic": "Safety First",
+  "q": "When you pass a vulnerable road user, such as a pedestrian or bicyclist, you must leave a safe passing distance of at least:",
+  "img": null,
+  "choices": [
+   "Two feet",
+   "Three feet",
+   "Four feet",
+   "Six feet"
+  ],
+  "answer": 2,
+  "explain": "When you pass a vulnerable road user, you must leave a safe passing distance of at least four feet between your vehicle and the road user.",
+  "page": 49
+ },
+ {
+  "id": "safety-034",
+  "topic": "Safety First",
+  "q": "Which of the following is NOT a vulnerable road user under Massachusetts law?",
+  "img": null,
+  "choices": [
+   "A roadside worker",
+   "A person on roller skates",
+   "A person riding a horse",
+   "A person driving a pickup truck"
+  ],
+  "answer": 3,
+  "explain": "Vulnerable road users include pedestrians, roadside workers, bicyclists, people riding horses, and people using wheelchairs, scooters, skateboards, or roller skates.",
+  "page": 49
+ },
+ {
+  "id": "safety-035",
+  "topic": "Safety First",
+  "q": "When a blind pedestrian using a white cane or guide dog is crossing the street, you must:",
+  "img": null,
+  "choices": [
+   "Stop completely and remain stopped until the person has safely crossed",
+   "Honk to let the person know you are there",
+   "Wave the person across",
+   "Drive slowly around the person"
+  ],
+  "answer": 0,
+  "explain": "The White Cane Law requires you to stop completely for a blind pedestrian. Remain stopped until the person has safely crossed, and do not honk or wave the person on.",
+  "page": 50
+ },
+ {
+  "id": "safety-036",
+  "topic": "Safety First",
+  "q": "When passing a bicycle or moped, you should lower your speed because:",
+  "img": null,
+  "choices": [
+   "Bicyclists must always ride in the center of the lane",
+   "The wind caused by your vehicle can throw a rider off balance",
+   "Mopeds can go faster than cars",
+   "You must stay behind bicycles at all times"
+  ],
+  "answer": 1,
+  "explain": "When passing a bicycle or moped, lower your speed. The wind caused by your vehicle can throw a rider off balance.",
+  "page": 50
+ },
+ {
+  "id": "safety-037",
+  "topic": "Safety First",
+  "q": "Before changing lanes or merging on a highway, why should you check your mirrors and blind spots twice?",
+  "img": "img/blind-spots.png",
+  "choices": [
+   "Motorcycles can be hidden in blind spots because of their size",
+   "Mirrors show everything around your vehicle",
+   "Other vehicles must yield to you when you signal",
+   "Blind spots only matter at night"
+  ],
+  "answer": 0,
+  "explain": "Motorcycles can be hidden in blind spots because of their size. Always check your mirrors and blind spots, signal early, and check twice before changing lanes.",
+  "page": 51
+ },
+ {
+  "id": "safety-038",
+  "topic": "Safety First",
+  "q": "Sharing a lane with a motorcycle is:",
+  "img": null,
+  "choices": [
+   "Allowed if the motorcycle is riding to one side of the lane",
+   "Allowed if the lane is wide",
+   "Illegal and very dangerous",
+   "Allowed when you are passing the motorcycle"
+  ],
+  "answer": 2,
+  "explain": "Motorcycles have the right to use the full width of a lane. Never move into the same lane space as a motorcycle, even if the lane is wide. Crowding into a lane with a motorcycle is illegal.",
+  "page": 51
+ },
+ {
+  "id": "safety-039",
+  "topic": "Safety First",
+  "q": "You want to turn left at an intersection and a motorcycle is coming toward you. You should:",
+  "img": null,
+  "choices": [
+   "Turn quickly before the motorcycle reaches the intersection",
+   "Flash your headlights and then turn",
+   "Turn if you think you have enough time",
+   "Let the motorcycle safely pass through the intersection first"
+  ],
+  "answer": 3,
+  "explain": "Cars turning left in front of oncoming motorcycles cause many crashes. Even if you have time to turn, the motorcyclist may not, so let the motorcycle pass through first.",
+  "page": 52
+ },
+ {
+  "id": "safety-040",
+  "topic": "Safety First",
+  "q": "When driving a moped, you must not drive faster than:",
+  "img": null,
+  "choices": [
+   "20 mph",
+   "25 mph",
+   "30 mph",
+   "40 mph"
+  ],
+  "answer": 1,
+  "explain": "Do not drive a moped faster than 25 mph. You must have a valid driver's license or learner's permit, and with a permit you may not carry passengers.",
+  "page": 52
+ },
+ {
+  "id": "alcohol-001",
+  "topic": "Alcohol & Suspensions",
+  "q": "Your driving record lists motor vehicle crashes in which you are found to be more than what percent at fault?",
+  "img": null,
+  "choices": [
+   "25 percent",
+   "50 percent",
+   "75 percent",
+   "100 percent"
+  ],
+  "answer": 1,
+  "explain": "The driving record lists crashes where you are found to be more than 50 percent at fault, along with civil infractions and criminal violations.",
+  "page": 55
+ },
+ {
+  "id": "alcohol-002",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you get a citation for a civil motor vehicle infraction (CMVI), how many days do you have to pay the fine or request a hearing?",
+  "img": null,
+  "choices": [
+   "10 days",
+   "30 days",
+   "20 days",
+   "60 days"
+  ],
+  "answer": 2,
+  "explain": "You have 20 days to pay or request a hearing. If you do not respond within 20 days, you are found responsible and charged a large late fee.",
+  "page": 56
+ },
+ {
+  "id": "alcohol-003",
+  "topic": "Alcohol & Suspensions",
+  "q": "Which of the following is a criminal motor vehicle violation?",
+  "img": null,
+  "choices": [
+   "Speeding",
+   "Not obeying a traffic signal",
+   "Failing to signal",
+   "Leaving the scene of a crash"
+  ],
+  "answer": 3,
+  "explain": "Criminal motor vehicle offenses include driving with a suspended license, operating under the influence (OUI), and leaving the scene of a crash. Speeding and not obeying signals are civil infractions.",
+  "page": 58
+ },
+ {
+  "id": "alcohol-004",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are found guilty of three speeding violations within a 12-month period, your license will be suspended for:",
+  "img": null,
+  "choices": [
+   "30 days",
+   "60 days",
+   "90 days",
+   "One year"
+  ],
+  "answer": 0,
+  "explain": "Three speeding violations within a 12-month period cause an automatic 30-day suspension.",
+  "page": 59
+ },
+ {
+  "id": "alcohol-005",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are under 21, it is illegal to possess, carry, or transport alcohol unless:",
+  "img": null,
+  "choices": [
+   "It is in the trunk of the vehicle",
+   "You are accompanied by a parent or guardian",
+   "The containers are unopened",
+   "You are accompanied by any adult over 21"
+  ],
+  "answer": 1,
+  "explain": "If you are under 21, it is illegal to possess, carry, or transport alcohol unless accompanied by a parent or guardian. Your license will be suspended for 90 days to one year for breaking this law.",
+  "page": 74
+ },
+ {
+  "id": "alcohol-006",
+  "topic": "Alcohol & Suspensions",
+  "q": "If your license or permit has been suspended or revoked, you may drive:",
+  "img": null,
+  "choices": [
+   "Only during daylight hours",
+   "Only in states other than Massachusetts",
+   "Nowhere; it is not valid in Massachusetts or anywhere else",
+   "Only with a licensed driver at least 21 years old beside you"
+  ],
+  "answer": 2,
+  "explain": "A suspended or revoked license or permit is not valid. You are not allowed to drive in Massachusetts or anywhere else, and doing so is a criminal motor vehicle violation.",
+  "page": 67
+ },
+ {
+  "id": "alcohol-007",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you have three surchargeable events within a two-year period, you must:",
+  "img": null,
+  "choices": [
+   "Complete a Driver Retraining course",
+   "Install an Ignition Interlock Device",
+   "Serve an automatic 60-day suspension",
+   "Pay a $500 reinstatement fee"
+  ],
+  "answer": 0,
+  "explain": "Three surchargeable events within two years require you to complete the Massachusetts Driver Retraining course, or your license will be suspended.",
+  "page": 59
+ },
+ {
+  "id": "alcohol-008",
+  "topic": "Alcohol & Suspensions",
+  "q": "After the RMV tells you to take a Driver Retraining course, you must complete it within how many days or your license will be suspended?",
+  "img": null,
+  "choices": [
+   "30 days",
+   "60 days",
+   "120 days",
+   "90 days"
+  ],
+  "answer": 3,
+  "explain": "You must complete the retraining course within 90 days or your license will be suspended until you complete the course.",
+  "page": 59
+ },
+ {
+  "id": "alcohol-009",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you have seven surchargeable events within a three-year period, your license will be suspended automatically for:",
+  "img": null,
+  "choices": [
+   "30 days",
+   "90 days",
+   "60 days",
+   "Four years"
+  ],
+  "answer": 2,
+  "explain": "Seven surchargeable events within a three-year period cause an automatic 60-day suspension.",
+  "page": 59
+ },
+ {
+  "id": "alcohol-010",
+  "topic": "Alcohol & Suspensions",
+  "q": "Motor vehicle violations and at-fault crashes are called:",
+  "img": null,
+  "choices": [
+   "Habitual offenses",
+   "Surchargeable events",
+   "Civil citations",
+   "Criminal violations"
+  ],
+  "answer": 1,
+  "explain": "Motor vehicle violations and at-fault crashes are called surchargeable events. Each one counts toward a possible license suspension.",
+  "page": 59
+ },
+ {
+  "id": "alcohol-011",
+  "topic": "Alcohol & Suspensions",
+  "q": "The Massachusetts Driver Retraining Course:",
+  "img": null,
+  "choices": [
+   "Teaches you new driving skills",
+   "Removes offenses and surcharges from your driving record",
+   "Helps you learn to change your driving behavior",
+   "Replaces any required alcohol education program"
+  ],
+  "answer": 2,
+  "explain": "The course does not teach driving skills. It helps you change your driving behavior, and it does not remove offenses or replace other requirements.",
+  "page": 59
+ },
+ {
+  "id": "alcohol-012",
+  "topic": "Alcohol & Suspensions",
+  "q": "A Habitual Traffic Offender (three major moving violations, or any twelve major or minor moving violations, within five years) will have their license suspended for:",
+  "img": null,
+  "choices": [
+   "One year",
+   "Two years",
+   "Four years",
+   "Lifetime"
+  ],
+  "answer": 2,
+  "explain": "A Habitual Traffic Offender's license is suspended for four years.",
+  "page": 62
+ },
+ {
+  "id": "alcohol-013",
+  "topic": "Alcohol & Suspensions",
+  "q": "Even if you are not convicted, the RMV can suspend your driving privileges for using a false license or ID for:",
+  "img": null,
+  "choices": [
+   "Six months",
+   "30 days",
+   "90 days",
+   "Three years"
+  ],
+  "answer": 0,
+  "explain": "The RMV can suspend your license for up to six months for a false license or ID. A conviction is not required.",
+  "page": 74
+ },
+ {
+  "id": "alcohol-014",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are convicted of using a false or altered license or ID, your license will be suspended for:",
+  "img": null,
+  "choices": [
+   "90 days",
+   "Six months",
+   "One year",
+   "Three years"
+  ],
+  "answer": 2,
+  "explain": "If you are convicted of a false or altered license/ID offense, your license will be suspended for one year.",
+  "page": 74
+ },
+ {
+  "id": "alcohol-015",
+  "topic": "Alcohol & Suspensions",
+  "q": "What is the license suspension for a first offense of operating under the influence (OUI)?",
+  "img": null,
+  "choices": [
+   "180 days",
+   "One year",
+   "Two years",
+   "Eight years"
+  ],
+  "answer": 1,
+  "explain": "A first OUI offense carries a one-year license suspension, a fine of $500 to $5,000, and up to 2 1/2 years in prison.",
+  "page": 68
+ },
+ {
+  "id": "alcohol-016",
+  "topic": "Alcohol & Suspensions",
+  "q": "What is the license suspension for a second offense of operating under the influence (OUI)?",
+  "img": null,
+  "choices": [
+   "One year",
+   "Three years",
+   "Eight years",
+   "Two years"
+  ],
+  "answer": 3,
+  "explain": "A second OUI offense carries a two-year license suspension and a minimum of 30 days in prison.",
+  "page": 68
+ },
+ {
+  "id": "alcohol-017",
+  "topic": "Alcohol & Suspensions",
+  "q": "A third offense of operating under the influence (OUI) is a felony. What is the license suspension?",
+  "img": null,
+  "choices": [
+   "Five years",
+   "Eight years",
+   "Ten years",
+   "Lifetime"
+  ],
+  "answer": 1,
+  "explain": "A third OUI offense (felony) carries an eight-year license suspension. A fourth is ten years and a fifth is lifetime.",
+  "page": 68
+ },
+ {
+  "id": "alcohol-018",
+  "topic": "Alcohol & Suspensions",
+  "q": "For a first OUI offense, the court may allow you to complete an alcohol education course to reduce your suspension. If you are under 21, the suspension is reduced to:",
+  "img": null,
+  "choices": [
+   "45 to 90 days",
+   "180 days",
+   "210 days",
+   "One year"
+  ],
+  "answer": 2,
+  "explain": "With an alcohol education course on a first offense, the suspension is 45 to 90 days for drivers over 21 and 210 days for drivers under 21.",
+  "page": 68
+ },
+ {
+  "id": "alcohol-019",
+  "topic": "Alcohol & Suspensions",
+  "q": "For license suspensions of two years or more, what must you do to reinstate your license?",
+  "img": null,
+  "choices": [
+   "Pass a learner's permit exam and a road test",
+   "Pay a reinstatement fee only",
+   "Complete a Driver Retraining course only",
+   "Nothing; the license is restored automatically"
+  ],
+  "answer": 0,
+  "explain": "For suspensions of two years or more, you must pass a learner's permit exam and road test to reinstate your license, in addition to paying the reinstatement fee.",
+  "page": 68
+ },
+ {
+  "id": "alcohol-020",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are over age 21 and fail a chemical test (BAC of 0.08 or higher), your license is suspended for:",
+  "img": null,
+  "choices": [
+   "90 days",
+   "180 days",
+   "One year",
+   "30 days or until the court case ends, whichever is shorter"
+  ],
+  "answer": 3,
+  "explain": "Drivers over 21 who fail a chemical test are suspended for 30 days or until the conclusion of the court case, whichever is shorter.",
+  "page": 69
+ },
+ {
+  "id": "alcohol-021",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are age 18 to 21 and fail a chemical test, your license is suspended for:",
+  "img": null,
+  "choices": [
+   "30 days",
+   "30 days plus an additional 180 days",
+   "30 days plus an additional one year",
+   "Three years"
+  ],
+  "answer": 1,
+  "explain": "Drivers age 18 to 21 who fail a chemical test are suspended for 30 days plus an additional 180 days.",
+  "page": 69
+ },
+ {
+  "id": "alcohol-022",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are under age 18 and fail a chemical test, your license is suspended for:",
+  "img": null,
+  "choices": [
+   "30 days plus an additional one year",
+   "30 days plus an additional 180 days",
+   "180 days",
+   "Three years plus one year"
+  ],
+  "answer": 0,
+  "explain": "Drivers under 18 who fail a chemical test are suspended for 30 days plus an additional one year. On a first OUI case, the one year can be reduced to 180 days by entering a DPH-approved alcohol education program.",
+  "page": 69
+ },
+ {
+  "id": "alcohol-023",
+  "topic": "Alcohol & Suspensions",
+  "q": "A driver under 21 who failed a chemical test wins the court case. What happens to the requirement to take an alcohol education course?",
+  "img": null,
+  "choices": [
+   "It is cancelled",
+   "It becomes optional",
+   "It still applies",
+   "It is replaced by a Driver Retraining course"
+  ],
+  "answer": 2,
+  "explain": "It does not matter what happens with your court case. Even if you win the case, you must still take the alcohol education course.",
+  "page": 69
+ },
+ {
+  "id": "alcohol-024",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are over age 21, have no prior OUI offenses, and refuse a chemical test, your license will be suspended for:",
+  "img": null,
+  "choices": [
+   "30 days",
+   "180 days",
+   "One year",
+   "Three years"
+  ],
+  "answer": 1,
+  "explain": "Drivers over 21 with no prior OUI offenses who refuse a chemical test lose their license for 180 days.",
+  "page": 70
+ },
+ {
+  "id": "alcohol-025",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are over age 21, have one prior OUI offense, and refuse a chemical test, your license will be suspended for:",
+  "img": null,
+  "choices": [
+   "180 days",
+   "One year",
+   "Five years",
+   "Three years"
+  ],
+  "answer": 3,
+  "explain": "A driver over 21 with one prior OUI offense who refuses a chemical test is suspended for three years. Two priors means five years, and three or more means lifetime.",
+  "page": 70
+ },
+ {
+  "id": "alcohol-026",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are age 18 to 21, have no prior OUI offenses, and refuse a chemical test, your license will be suspended for:",
+  "img": null,
+  "choices": [
+   "180 days",
+   "Three years",
+   "Three years plus 180 days",
+   "Five years plus 180 days"
+  ],
+  "answer": 2,
+  "explain": "Drivers age 18 to 21 who refuse a chemical test with no prior OUI offenses are suspended for three years plus 180 days.",
+  "page": 70
+ },
+ {
+  "id": "alcohol-027",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are under age 18, have no prior OUI offenses, and refuse a chemical test, your license will be suspended for:",
+  "img": null,
+  "choices": [
+   "Three years plus one year",
+   "Three years plus 180 days",
+   "One year",
+   "180 days"
+  ],
+  "answer": 0,
+  "explain": "Drivers under 18 who refuse a chemical test with no prior OUI offenses are suspended for three years plus one year.",
+  "page": 70
+ },
+ {
+  "id": "alcohol-028",
+  "topic": "Alcohol & Suspensions",
+  "q": "When the RMV counts prior OUI offenses for a chemical test refusal suspension, which of the following does NOT count as a prior OUI offense?",
+  "img": null,
+  "choices": [
+   "A court conviction for OUI",
+   "A court-ordered assignment to an alcohol education program",
+   "A previous chemical test refusal",
+   "Any of these count as a prior offense"
+  ],
+  "answer": 2,
+  "explain": "A prior OUI offense means a court conviction for OUI or a court-ordered alcohol education program. Chemical test refusals do not count as prior OUI offenses.",
+  "page": 70
+ },
+ {
+  "id": "alcohol-029",
+  "topic": "Alcohol & Suspensions",
+  "q": "Under the Massachusetts Implied Consent Law, every licensed driver must agree to:",
+  "img": null,
+  "choices": [
+   "Let police search their vehicle at any time",
+   "Submit to a breathalyzer or blood test in certain cases",
+   "Retake the road test when renewing a license",
+   "Carry proof of insurance at all times"
+  ],
+  "answer": 1,
+  "explain": "Massachusetts has an Implied Consent Law. Every licensed driver must agree to a breathalyzer or blood test in certain cases.",
+  "page": 72
+ },
+ {
+  "id": "alcohol-030",
+  "topic": "Alcohol & Suspensions",
+  "q": "If your BAC is above the legal limit OR you refuse a breathalyzer or blood test, the police officer must:",
+  "img": null,
+  "choices": [
+   "Give you a written warning",
+   "Let you drive home if you pass a field sobriety test",
+   "Take away your license and give you a notice of suspension",
+   "Give you 20 days to request a hearing before any suspension"
+  ],
+  "answer": 2,
+  "explain": "The officer must take away your license and give you a notice of suspension, which is effective immediately.",
+  "page": 73
+ },
+ {
+  "id": "alcohol-031",
+  "topic": "Alcohol & Suspensions",
+  "q": "You are operating above the legal limit if your blood alcohol concentration (BAC) is:",
+  "img": null,
+  "choices": [
+   "0.02 or higher",
+   "0.05 or higher",
+   "0.10 or higher",
+   "0.08 or higher"
+  ],
+  "answer": 3,
+  "explain": "You are operating above the legal limit if you have a BAC of 0.08 or higher.",
+  "page": 73
+ },
+ {
+  "id": "alcohol-032",
+  "topic": "Alcohol & Suspensions",
+  "q": "Under Massachusetts' zero-tolerance law, a driver under 21 will lose their license with a BAC as low as:",
+  "img": null,
+  "choices": [
+   "0.02",
+   "0.01",
+   "0.05",
+   "0.08"
+  ],
+  "answer": 0,
+  "explain": "Massachusetts has a zero-tolerance law. A driver under 21 caught with a BAC as low as 0.02 will lose their license.",
+  "page": 73
+ },
+ {
+  "id": "alcohol-033",
+  "topic": "Alcohol & Suspensions",
+  "q": "Compared with other drivers, drivers under age 21 are how likely to be involved in alcohol-related crashes?",
+  "img": null,
+  "choices": [
+   "Half as likely",
+   "Equally likely",
+   "Twice as likely",
+   "Ten times as likely"
+  ],
+  "answer": 2,
+  "explain": "Drivers under 21 are twice as likely as other drivers to be involved in alcohol-related crashes, which is one reason the laws are stronger for them.",
+  "page": 73
+ },
+ {
+  "id": "alcohol-034",
+  "topic": "Alcohol & Suspensions",
+  "q": "Alcohol is a:",
+  "img": null,
+  "choices": [
+   "Stimulant",
+   "Depressant",
+   "Hallucinogen",
+   "Pain reliever"
+  ],
+  "answer": 1,
+  "explain": "Whether it is beer, wine, or hard liquor, alcohol is a depressant. It slows your reflexes and distorts your vision and judgment.",
+  "page": 71
+ },
+ {
+  "id": "alcohol-035",
+  "topic": "Alcohol & Suspensions",
+  "q": "Each year in the United States, alcohol causes about what percent of all highway deaths?",
+  "img": null,
+  "choices": [
+   "10%",
+   "20%",
+   "30%",
+   "50%"
+  ],
+  "answer": 2,
+  "explain": "Alcohol causes about 30% of all highway deaths in the United States each year.",
+  "page": 71
+ },
+ {
+  "id": "alcohol-036",
+  "topic": "Alcohol & Suspensions",
+  "q": "Alcohol use combined with marijuana use makes the risk of a crash how many times more likely?",
+  "img": null,
+  "choices": [
+   "Twelve times",
+   "Two times",
+   "Five times",
+   "Twenty times"
+  ],
+  "answer": 0,
+  "explain": "Alcohol alone makes a crash five times more likely. Alcohol combined with marijuana makes it twelve times more likely.",
+  "page": 71
+ },
+ {
+  "id": "alcohol-037",
+  "topic": "Alcohol & Suspensions",
+  "q": "Which of the following removes alcohol from your body?",
+  "img": null,
+  "choices": [
+   "Drinking black coffee",
+   "Taking a cold shower",
+   "Exercising",
+   "Time"
+  ],
+  "answer": 3,
+  "explain": "Alcohol is processed by your liver and kidneys. Coffee, cold showers, exercise, or eating do not change how quickly alcohol leaves your body. Only time will.",
+  "page": 72
+ },
+ {
+  "id": "alcohol-038",
+  "topic": "Alcohol & Suspensions",
+  "q": "A 12-ounce beer contains about the same amount of alcohol as:",
+  "img": null,
+  "choices": [
+   "A five-ounce glass of wine",
+   "A twelve-ounce glass of wine",
+   "Three ounces of 80-proof liquor",
+   "Two five-ounce glasses of wine"
+  ],
+  "answer": 0,
+  "explain": "A 12-ounce beer, a five-ounce glass of wine, and one and a half ounces of 80-proof liquor each contain about the same amount of alcohol (about 1/2 ounce).",
+  "page": 72
+ },
+ {
+  "id": "alcohol-039",
+  "topic": "Alcohol & Suspensions",
+  "q": "One drink (a 12-ounce beer, a five-ounce glass of wine, or 1 1/2 ounces of 80-proof liquor) can raise an average person's BAC by about:",
+  "img": null,
+  "choices": [
+   "0.01",
+   "0.05",
+   "0.02",
+   "0.08"
+  ],
+  "answer": 2,
+  "explain": "Any one of these drinks can raise an average person's BAC by 0.02.",
+  "page": 72
+ },
+ {
+  "id": "alcohol-040",
+  "topic": "Alcohol & Suspensions",
+  "q": "Which of the following does NOT affect your blood alcohol concentration (BAC)?",
+  "img": null,
+  "choices": [
+   "Your body weight",
+   "The amount of food you ate before drinking",
+   "How long you have been drinking",
+   "The kind of alcoholic beverage you drink"
+  ],
+  "answer": 3,
+  "explain": "BAC depends on body weight, how much you drank, food eaten, time spent drinking, and how fast your body processes alcohol. The kind of beverage does not matter.",
+  "page": 72
+ },
+ {
+  "id": "alcohol-041",
+  "topic": "Alcohol & Suspensions",
+  "q": "A driver with two or more OUI offenses who gets a hardship license or license reinstatement must have an Ignition Interlock Device. How long must they keep using it after the license has been reinstated?",
+  "img": null,
+  "choices": [
+   "Six months",
+   "Two years",
+   "One year",
+   "Five years"
+  ],
+  "answer": 1,
+  "explain": "You must use the device the entire time you have a hardship license and for two more years after your license has been reinstated.",
+  "page": 73
+ },
+ {
+  "id": "alcohol-042",
+  "topic": "Alcohol & Suspensions",
+  "q": "If you are under 21 and you buy, or try to buy, alcohol, your license will be suspended for:",
+  "img": null,
+  "choices": [
+   "30 days",
+   "60 days",
+   "180 days",
+   "Three years"
+  ],
+  "answer": 2,
+  "explain": "If you are under 21 and you buy, or try to buy, alcohol, your license will be suspended for 180 days.",
+  "page": 74
+ },
+ {
+  "id": "alcohol-043",
+  "topic": "Alcohol & Suspensions",
+  "q": "Under the Open Container Law, you may not have an open alcoholic drink inside your vehicle:",
+  "img": null,
+  "choices": [
+   "Only if you are under 21",
+   "Even if someone else is holding it",
+   "Unless it is in the back seat",
+   "Only while the vehicle is moving on a highway"
+  ],
+  "answer": 1,
+  "explain": "You may not drink alcohol while driving, and you may not have an open alcoholic drink inside your vehicle, even if someone else is holding it.",
+  "page": 74
+ },
+ {
+  "id": "alcohol-044",
+  "topic": "Alcohol & Suspensions",
+  "q": "Besides making it harder to respond to sights and sounds, marijuana also causes:",
+  "img": null,
+  "choices": [
+   "Better reaction time",
+   "A bad loss of night vision",
+   "Improved concentration",
+   "No change in driving ability after dark"
+  ],
+  "answer": 1,
+  "explain": "Marijuana makes it harder to respond to sights and sounds, and these problems get worse after dark because it also causes a bad loss of night vision.",
+  "page": 74
+ },
+ {
+  "id": "alcohol-045",
+  "topic": "Alcohol & Suspensions",
+  "q": "You can be charged with operating under the influence (OUI) if you are impaired by:",
+  "img": null,
+  "choices": [
+   "Alcohol",
+   "Illegal drugs",
+   "Prescription or over-the-counter medicine",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "Laws for operating under the influence of alcohol also apply to drugs. You can be considered OUI with prescription drugs. It is illegal to drive while impaired by any substance.",
+  "page": 75,
+  "lock": true
+ },
+ {
+  "id": "rules-001",
+  "topic": "Rules of the Road",
+  "q": "You must signal a turn at least how far before making the turn?",
+  "img": null,
+  "choices": [
+   "50 feet",
+   "100 feet",
+   "200 feet",
+   "500 feet"
+  ],
+  "answer": 1,
+  "explain": "Signal your turn at least 100 feet before making the turn (at least 500 feet on a highway).",
+  "page": 97
+ },
+ {
+  "id": "rules-002",
+  "topic": "Rules of the Road",
+  "q": "On a highway, you should signal your exit at least how far before you reach the exit ramp?",
+  "img": null,
+  "choices": [
+   "100 feet",
+   "200 feet",
+   "500 feet",
+   "1,000 feet"
+  ],
+  "answer": 2,
+  "explain": "Be sure to signal your exit at least 500 feet before you reach the exit ramp.",
+  "page": 95
+ },
+ {
+  "id": "rules-003",
+  "topic": "Rules of the Road",
+  "q": "Any time you want to change lanes, you must first:",
+  "img": null,
+  "choices": [
+   "Check your mirrors and the blind spot on the side you are moving toward, then signal",
+   "Signal, then move, and check your mirrors after the move",
+   "Sound your horn and move",
+   "Speed up and move quickly"
+  ],
+  "answer": 0,
+  "explain": "Check your mirrors and your blind spot, signal your intent, then make your move: look, signal, move.",
+  "page": 93
+ },
+ {
+  "id": "rules-004",
+  "topic": "Rules of the Road",
+  "q": "You must use your signals when:",
+  "img": null,
+  "choices": [
+   "Pulling away from a curb",
+   "Pulling over to the side of the road",
+   "Entering or exiting an expressway",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "You must signal when changing lanes, turning, pulling away from a curb, pulling over, and entering or exiting an expressway.",
+  "page": 93,
+  "lock": true
+ },
+ {
+  "id": "rules-005",
+  "topic": "Rules of the Road",
+  "q": "When you are turning, it is best to signal:",
+  "img": null,
+  "choices": [
+   "After you finish braking",
+   "Only if other vehicles are behind you",
+   "As you begin the turn",
+   "Before you apply your brakes"
+  ],
+  "answer": 3,
+  "explain": "Signal your turn at least 100 feet before making the turn. It is best to signal before you apply your brakes, so you make your intentions known to other drivers.",
+  "page": 97
+ },
+ {
+  "id": "rules-006",
+  "topic": "Rules of the Road",
+  "q": "On a roadway with two or more lanes in your direction, you should use the right lane unless:",
+  "img": null,
+  "choices": [
+   "You are driving at the speed limit",
+   "Traffic is light",
+   "You are passing another vehicle or making a left turn",
+   "You are driving at night"
+  ],
+  "answer": 2,
+  "explain": "Use the right lane unless you are passing, making a left turn, or the right lane is blocked.",
+  "page": 94
+ },
+ {
+  "id": "rules-007",
+  "topic": "Rules of the Road",
+  "q": "You are on a four-lane highway and see a stopped emergency vehicle with flashing lights. If it is safe, you must:",
+  "img": null,
+  "choices": [
+   "Move over to leave an open lane between you and the emergency vehicle",
+   "Stop in your lane until it leaves",
+   "Speed up to pass it quickly",
+   "Stay in the lane next to it"
+  ],
+  "answer": 0,
+  "explain": "The move-over law requires you to slow down and, if possible, move to a lane that is not next to the stopped emergency vehicle.",
+  "page": 104
+ },
+ {
+  "id": "rules-008",
+  "topic": "Rules of the Road",
+  "q": "When you enter a highway, you must:",
+  "img": null,
+  "choices": [
+   "Stop at the end of the ramp before entering",
+   "Yield to drivers already on the highway and increase your speed to match traffic",
+   "Enter at a slower speed than traffic so others can see you",
+   "Expect drivers on the highway to yield to you"
+  ],
+  "answer": 1,
+  "explain": "Yield the right-of-way to drivers already on the highway, and increase your speed to match vehicles already on the road.",
+  "page": 95
+ },
+ {
+  "id": "rules-009",
+  "topic": "Rules of the Road",
+  "q": "On an expressway with three or more lanes in your direction, the far left lane is for:",
+  "img": null,
+  "choices": [
+   "Slower driving",
+   "Trucks and buses",
+   "Exiting the highway",
+   "Passing"
+  ],
+  "answer": 3,
+  "explain": "Use the far right lane for slower driving, the middle lane for faster driving, and the far left lane for passing.",
+  "page": 95
+ },
+ {
+  "id": "rules-010",
+  "topic": "Rules of the Road",
+  "q": "The shaded areas around the car in this diagram are:",
+  "img": "img/blind-spots.png",
+  "choices": [
+   "Blind spots you cannot see with your mirrors",
+   "Areas where you may pass",
+   "Safe following distances",
+   "Areas you can see with your rearview mirror"
+  ],
+  "answer": 0,
+  "explain": "Blind spots are areas around your vehicle that you cannot see with your vehicle's mirrors. Check them before you move.",
+  "page": 95
+ },
+ {
+  "id": "rules-011",
+  "topic": "Rules of the Road",
+  "q": "If your vehicle breaks down on the highway, you should:",
+  "img": null,
+  "choices": [
+   "Stop in the travel lane and turn on your hazard lights",
+   "Stand behind your vehicle to warn traffic",
+   "Move it to the breakdown lane or shoulder and stay in your vehicle",
+   "Walk along the breakdown lane to the next exit"
+  ],
+  "answer": 2,
+  "explain": "Move your vehicle to the breakdown lane or shoulder, as far from the travel lane as you can, and stay in your vehicle.",
+  "page": 96
+ },
+ {
+  "id": "rules-012",
+  "topic": "Rules of the Road",
+  "q": "When you are turning at an intersection, you must yield to:",
+  "img": null,
+  "choices": [
+   "No one, if you signaled",
+   "Only vehicles larger than yours",
+   "Only pedestrians",
+   "Bicyclists going straight through the intersection"
+  ],
+  "answer": 3,
+  "explain": "If you're turning, you must yield to bicyclists going straight through an intersection. Never cut in front of a bicyclist.",
+  "page": 96
+ },
+ {
+  "id": "rules-013",
+  "topic": "Rules of the Road",
+  "q": "Once you have started a turn through an intersection and decide you do not want to make it, you should:",
+  "img": null,
+  "choices": [
+   "Stop in the intersection and change direction",
+   "Complete the turn, then drive to the next intersection and work your way back",
+   "Back up to where you started",
+   "Stop and wait for traffic to clear"
+  ],
+  "answer": 1,
+  "explain": "Once you have started a turn, you must follow through. Do not stop in mid-turn and change direction.",
+  "page": 98
+ },
+ {
+  "id": "rules-014",
+  "topic": "Rules of the Road",
+  "q": "You may not make a U-turn anyplace where you or other drivers cannot see:",
+  "img": null,
+  "choices": [
+   "100 feet away",
+   "500 feet away",
+   "200 feet away",
+   "1,000 feet away"
+  ],
+  "answer": 1,
+  "explain": "Do not make a U-turn at the crest of a hill, near a curve, or anyplace where you or other drivers cannot see 500 feet away.",
+  "page": 98
+ },
+ {
+  "id": "rules-015",
+  "topic": "Rules of the Road",
+  "q": "What does this sign mean?",
+  "img": "img/center-lane-turn-sign.png",
+  "choices": [
+   "The center lane is for passing only",
+   "Traffic in the center lane must go straight",
+   "The center lane is for left turns by vehicles from both directions",
+   "The center lane is for buses only"
+  ],
+  "answer": 2,
+  "explain": "On some two-way roads, a center lane is marked as a common left-turn lane used by vehicles in both directions.",
+  "page": 98
+ },
+ {
+  "id": "rules-016",
+  "topic": "Rules of the Road",
+  "q": "A center lane marked like this may be used:",
+  "img": "img/two-way-left-turn-lane.png",
+  "choices": [
+   "Only for making left turns",
+   "For passing slower vehicles",
+   "For travel when the other lanes are full",
+   "For parking"
+  ],
+  "answer": 0,
+  "explain": "The center lane is a common left-turn lane for both directions. You may not travel in a center turning lane.",
+  "page": 98
+ },
+ {
+  "id": "rules-017",
+  "topic": "Rules of the Road",
+  "q": "You are stopped at a traffic light that turns green, and pedestrians are still in the crosswalk. You must:",
+  "img": null,
+  "choices": [
+   "Sound your horn to warn them",
+   "Go, because you have the green light",
+   "Drive around them",
+   "Yield to the pedestrians"
+  ],
+  "answer": 3,
+  "explain": "If you are stopped at a traffic light that turns green, you must yield to pedestrians already in the crosswalk.",
+  "page": 99
+ },
+ {
+  "id": "rules-018",
+  "topic": "Rules of the Road",
+  "q": "When you are turning, pedestrians have the right-of-way if they are:",
+  "img": null,
+  "choices": [
+   "Only in a marked crosswalk at a traffic signal",
+   "Only crossing with a WALK signal",
+   "Using a sidewalk or crossing a driveway or an alley",
+   "Only children or seniors"
+  ],
+  "answer": 2,
+  "explain": "When turning, look for pedestrians. Pedestrians have the right-of-way if using a sidewalk or crossing a driveway or an alley.",
+  "page": 100
+ },
+ {
+  "id": "rules-019",
+  "topic": "Rules of the Road",
+  "q": "At an intersection not controlled by signs or signals, you must yield the right-of-way to:",
+  "img": null,
+  "choices": [
+   "A vehicle that has entered the intersection from your right",
+   "A vehicle coming from your left",
+   "No one, if you are going straight",
+   "The faster vehicle"
+  ],
+  "answer": 0,
+  "explain": "At an uncontrolled intersection, you must yield to any vehicle that has entered the intersection from your right or is coming from your right.",
+  "page": 100
+ },
+ {
+  "id": "rules-020",
+  "topic": "Rules of the Road",
+  "q": "At a four-way stop, you and another vehicle stop at the same time. The other vehicle is directly to your right. You must:",
+  "img": null,
+  "choices": [
+   "Go first, because you are on the left",
+   "Yield to the vehicle on your right",
+   "Go first if you are going straight",
+   "Sound your horn and go"
+  ],
+  "answer": 1,
+  "explain": "At a four-way stop, yield to a vehicle directly to your right that has stopped at the same time as you.",
+  "page": 100
+ },
+ {
+  "id": "rules-021",
+  "topic": "Rules of the Road",
+  "q": "When making a left turn, you must yield the right-of-way to:",
+  "img": null,
+  "choices": [
+   "Oncoming vehicles",
+   "Vehicles already in the intersection",
+   "Pedestrians or bicyclists crossing your path",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "When making any left turn, yield to oncoming vehicles, vehicles already in the intersection, and pedestrians or bicyclists crossing your path.",
+  "page": 100,
+  "lock": true
+ },
+ {
+  "id": "rules-022",
+  "topic": "Rules of the Road",
+  "q": "In a rotary, traffic travels:",
+  "img": null,
+  "choices": [
+   "Clockwise",
+   "In whichever direction is shortest",
+   "Straight across the central island",
+   "Counter-clockwise"
+  ],
+  "answer": 3,
+  "explain": "Traffic travels counter-clockwise in a rotary.",
+  "page": 101
+ },
+ {
+  "id": "rules-023",
+  "topic": "Rules of the Road",
+  "q": "When entering a rotary, you must yield the right-of-way to:",
+  "img": null,
+  "choices": [
+   "Vehicles already in the rotary and pedestrians",
+   "Vehicles waiting to enter the rotary",
+   "No one, if you entered first",
+   "Only trucks and buses"
+  ],
+  "answer": 0,
+  "explain": "Always yield to vehicles already in the rotary (unless told differently by signs or police) and to pedestrians.",
+  "page": 101
+ },
+ {
+  "id": "rules-024",
+  "topic": "Rules of the Road",
+  "q": "When you are ready to exit a rotary, you should:",
+  "img": null,
+  "choices": [
+   "Use your left turn signal",
+   "Stop, then exit",
+   "Use your right turn signal",
+   "Not signal"
+  ],
+  "answer": 2,
+  "explain": "Travel through the rotary and, when you are ready to exit, use your right turn signal.",
+  "page": 101
+ },
+ {
+  "id": "rules-025",
+  "topic": "Rules of the Road",
+  "q": "In a multiple-lane rotary with no signs, to make a three-quarter turn or a U-turn you should:",
+  "img": null,
+  "choices": [
+   "Enter from the right lane and stay in it",
+   "Enter from the left lane and exit onto the left lane",
+   "Enter from any lane and exit onto any lane",
+   "Enter from the left lane, travel in the inner lane, and exit onto the right lane"
+  ],
+  "answer": 3,
+  "explain": "For a three-quarter turn or U-turn, enter from the left lane, travel through the middle or inner lane, and exit onto the right lane.",
+  "page": 101
+ },
+ {
+  "id": "rules-026",
+  "topic": "Rules of the Road",
+  "q": "Compared to a rotary, a roundabout like this one is:",
+  "img": "img/roundabout.png",
+  "choices": [
+   "Larger, built for speeds up to 40 mph",
+   "Generally smaller, with a smaller central barrier and lower speeds",
+   "Controlled by traffic signals",
+   "Traveled in a clockwise direction"
+  ],
+  "answer": 1,
+  "explain": "Roundabouts are much smaller than rotaries with a smaller central barrier, and their size requires speeds of 25 mph or less.",
+  "page": 102
+ },
+ {
+  "id": "rules-027",
+  "topic": "Rules of the Road",
+  "q": "You are waiting to turn left and a driver in stopped traffic waves you through. You should remember that:",
+  "img": null,
+  "choices": [
+   "You now have the right-of-way",
+   "Oncoming traffic still has the right-of-way",
+   "You must turn right away",
+   "Waving drivers through is always safe"
+  ],
+  "answer": 1,
+  "explain": "Waving people in can cause courtesy crashes. Oncoming traffic has the right-of-way regardless of whether someone is waving at you.",
+  "page": 102
+ },
+ {
+  "id": "rules-028",
+  "topic": "Rules of the Road",
+  "q": "If you cross a broken yellow line to pass, you must be able to see clearly in front of you at least:",
+  "img": "img/pass-with-care.png",
+  "choices": [
+   "100 feet",
+   "200 feet",
+   "400 feet",
+   "1,000 feet"
+  ],
+  "answer": 2,
+  "explain": "If you are crossing a broken yellow line to pass, you must be able to see clearly at least 400 feet in front of you.",
+  "page": 103
+ },
+ {
+  "id": "rules-029",
+  "topic": "Rules of the Road",
+  "q": "When passing on a two-way road, you must return to the right lane before an oncoming vehicle comes within:",
+  "img": null,
+  "choices": [
+   "200 feet",
+   "50 feet",
+   "100 feet",
+   "500 feet"
+  ],
+  "answer": 0,
+  "explain": "You must return to the right lane before any oncoming vehicle comes within 200 feet of you.",
+  "page": 103
+ },
+ {
+  "id": "rules-030",
+  "topic": "Rules of the Road",
+  "q": "You may pass on the right when:",
+  "img": null,
+  "choices": [
+   "The vehicle ahead is driving at the speed limit",
+   "The breakdown lane is empty",
+   "The vehicle ahead is a truck",
+   "The vehicle you are passing is making or about to make a left turn"
+  ],
+  "answer": 3,
+  "explain": "Passing on the right is allowed when the other vehicle is turning left, on a one-way street, or on a road where traffic moves in one direction.",
+  "page": 103
+ },
+ {
+  "id": "rules-031",
+  "topic": "Rules of the Road",
+  "q": "If another vehicle is passing you, you must:",
+  "img": null,
+  "choices": [
+   "Speed up",
+   "Move to the left",
+   "Slow down and stay to the right",
+   "Flash your headlights"
+  ],
+  "answer": 2,
+  "explain": "If you are being passed, slow down and stay to the right. Allow the other driver to pass safely. Do not speed up.",
+  "page": 103
+ },
+ {
+  "id": "rules-032",
+  "topic": "Rules of the Road",
+  "q": "You should not pass a vehicle that is stopped or turning because:",
+  "img": null,
+  "choices": [
+   "It may be stopped for another vehicle, a person, or an animal that you cannot see",
+   "Passing is only allowed on highways",
+   "Stopped vehicles always start moving again quickly",
+   "The driver may be using a mobile phone"
+  ],
+  "answer": 0,
+  "explain": "Do not pass vehicles that are stopped or are turning (both at intersections and at non-intersections). They may be stopped for another vehicle, a person, or an animal that you cannot see.",
+  "page": 104
+ },
+ {
+  "id": "rules-033",
+  "topic": "Rules of the Road",
+  "q": "A school bus ahead of you has its red lights flashing and its stop sign extended. You must:",
+  "img": "img/school-bus-view.png",
+  "choices": [
+   "Slow down and pass with care",
+   "Stop and remain stopped until the lights stop flashing or the stop sign folds back",
+   "Stop only if you are behind the bus",
+   "Stop, then pass when no children are in sight"
+  ],
+  "answer": 1,
+  "explain": "You must stop no matter which side of the road you are on, and remain stopped until the lights stop flashing or the stop sign folds back.",
+  "page": 105
+ },
+ {
+  "id": "rules-034",
+  "topic": "Rules of the Road",
+  "q": "You do NOT have to stop for a school bus with flashing red lights when:",
+  "img": null,
+  "choices": [
+   "It is on the other side of a two-lane road",
+   "You are running late",
+   "No children are visible",
+   "It is on the other side of a divided highway with a barrier between travel directions"
+  ],
+  "answer": 3,
+  "explain": "The only exception is a school bus stopped on the other side of a divided highway with a barrier between travel directions.",
+  "page": 105
+ },
+ {
+  "id": "rules-035",
+  "topic": "Rules of the Road",
+  "q": "If you cannot see a truck's rearview mirrors when you are behind it, you are:",
+  "img": "img/truck-blind-spot.png",
+  "choices": [
+   "Tailgating",
+   "At a safe following distance",
+   "Visible to the truck driver",
+   "Ready to pass"
+  ],
+  "answer": 0,
+  "explain": "If you cannot see a truck's rearview mirrors, you are tailgating, and the driver cannot see you.",
+  "page": 106
+ },
+ {
+  "id": "rules-036",
+  "topic": "Rules of the Road",
+  "q": "On a multiple-lane highway, trucks and buses can only drive in:",
+  "img": null,
+  "choices": [
+   "The far left lane",
+   "Any lane",
+   "The two right-hand lanes",
+   "The breakdown lane"
+  ],
+  "answer": 2,
+  "explain": "On a multiple-lane highway, trucks and buses can only drive in the two right-hand lanes. They use the far right lane for normal travel and the second lane for passing.",
+  "page": 106
+ },
+ {
+  "id": "rules-037",
+  "topic": "Rules of the Road",
+  "q": "This truck is making a right turn. What should the car driver have done?",
+  "img": "img/truck-right-turn.png",
+  "choices": [
+   "Passed the truck quickly on the right",
+   "Sounded the horn and kept going",
+   "Moved closer to the truck",
+   "Stayed behind the truck instead of passing it on the right"
+  ],
+  "answer": 3,
+  "explain": "Large vehicles make wide turns and may move left before turning right. Do not pass a truck on the right; stay behind until you know what the driver is doing.",
+  "page": 107
+ },
+ {
+  "id": "rules-038",
+  "topic": "Rules of the Road",
+  "q": "When you are passing a horse and it looks scared, you must:",
+  "img": null,
+  "choices": [
+   "Honk your horn to warn the rider",
+   "Pull your vehicle to the side and stop",
+   "Speed up to get past quickly",
+   "Flash your headlights"
+  ],
+  "answer": 1,
+  "explain": "If the animal you are passing looks scared, you must pull to the side and stop. Do not honk your horn or make a loud noise.",
+  "page": 109
+ },
+ {
+  "id": "rules-039",
+  "topic": "Rules of the Road",
+  "q": "If you park in a business or residential district, your vehicle must be no more than how far from the curb?",
+  "img": null,
+  "choices": [
+   "6 inches",
+   "12 inches",
+   "18 inches",
+   "3 feet"
+  ],
+  "answer": 1,
+  "explain": "In a business or residential district, your vehicle must be no more than 12 inches from the curb, unless angled parking is allowed.",
+  "page": 109
+ },
+ {
+  "id": "rules-040",
+  "topic": "Rules of the Road",
+  "q": "When parking uphill against a curb, you should turn your front wheels:",
+  "img": "img/uphill-downhill-parking.png",
+  "choices": [
+   "Inward, toward the curb",
+   "Straight ahead",
+   "Outward, toward the travel lane",
+   "Inward, toward the edge of the road"
+  ],
+  "answer": 2,
+  "explain": "Uphill against a curb, turn your wheels outward, toward the travel lane.",
+  "page": 110
+ },
+ {
+  "id": "rules-041",
+  "topic": "Rules of the Road",
+  "q": "When parking downhill against a curb, you should turn your front wheels:",
+  "img": "img/uphill-downhill-parking.png",
+  "choices": [
+   "Inward, toward the curb",
+   "Outward, toward the travel lane",
+   "Straight ahead",
+   "It does not matter if the parking brake is set"
+  ],
+  "answer": 0,
+  "explain": "Downhill against a curb, turn your wheels inward, toward the curb.",
+  "page": 110
+ },
+ {
+  "id": "rules-042",
+  "topic": "Rules of the Road",
+  "q": "When parking on a hill where there is no curb, you should turn your front wheels:",
+  "img": null,
+  "choices": [
+   "Outward, toward the travel lane",
+   "Straight ahead",
+   "Toward the center line",
+   "Inward, toward the edge of the road"
+  ],
+  "answer": 3,
+  "explain": "No curb: turn your wheels inward, toward the edge of the road, so the vehicle will not roll into traffic.",
+  "page": 110
+ },
+ {
+  "id": "rules-043",
+  "topic": "Rules of the Road",
+  "q": "You may not park within how many feet of an intersection?",
+  "img": null,
+  "choices": [
+   "10 feet",
+   "5 feet",
+   "20 feet",
+   "50 feet"
+  ],
+  "answer": 2,
+  "explain": "In Massachusetts, you may not park within 20 feet of an intersection.",
+  "page": 110
+ },
+ {
+  "id": "rules-044",
+  "topic": "Rules of the Road",
+  "q": "You may not park within how many feet of a fire hydrant?",
+  "img": null,
+  "choices": [
+   "10 feet",
+   "5 feet",
+   "20 feet",
+   "30 feet"
+  ],
+  "answer": 0,
+  "explain": "You may not park within ten feet of a fire hydrant or fire lane.",
+  "page": 111
+ },
+ {
+  "id": "rules-045",
+  "topic": "Rules of the Road",
+  "q": "In Massachusetts, you may NOT park:",
+  "img": null,
+  "choices": [
+   "In a bicycle lane",
+   "Facing the wrong way against traffic",
+   "In front of a driveway",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "You may not park in a bicycle lane, facing the wrong way against traffic, or in front of a driveway, among other places.",
+  "page": 110,
+  "lock": true
+ },
+ {
+  "id": "rules-046",
+  "topic": "Rules of the Road",
+  "q": "When no sidewalk is available, a pedestrian should walk:",
+  "img": null,
+  "choices": [
+   "On the shoulder, with traffic",
+   "On the shoulder, facing traffic",
+   "In the travel lane",
+   "In the middle of the road"
+  ],
+  "answer": 1,
+  "explain": "You must use a sidewalk when one is available. When there is none, walk on the shoulder facing traffic.",
+  "page": 112
+ },
+ {
+  "id": "rules-047",
+  "topic": "Rules of the Road",
+  "q": "A bicyclist may use the full travel lane:",
+  "img": null,
+  "choices": [
+   "Only when there is no bike lane",
+   "Only on one-way streets",
+   "Only when riding faster than traffic",
+   "Anywhere, anytime, even if there is a bike lane, except where bicycles are prohibited"
+  ],
+  "answer": 3,
+  "explain": "Bicyclists can use the full lane anywhere, anytime, on any street (except where bicycles are prohibited), even if there is a bike lane.",
+  "page": 112
+ },
+ {
+  "id": "rules-048",
+  "topic": "Rules of the Road",
+  "q": "A bicyclist does not have to signal a turn by hand when:",
+  "img": null,
+  "choices": [
+   "Both hands are needed for the bicycle's safe operation",
+   "Riding in a bike lane",
+   "No cars are in sight",
+   "Riding with another bicyclist"
+  ],
+  "answer": 0,
+  "explain": "Bicyclists must signal their intent by either hand to stop or turn. However, the signal does not have to be continuous or be made at all if both hands are needed for the bicycle's safe operation.",
+  "page": 115
+ },
+ {
+  "id": "rules-049",
+  "topic": "Rules of the Road",
+  "q": "Using the \"Dutch Reach\" method, you open your vehicle door:",
+  "img": null,
+  "choices": [
+   "With your near hand, as quickly as possible",
+   "Only after sounding your horn",
+   "With your far hand, the hand farther from the door",
+   "Without checking your mirrors"
+  ],
+  "answer": 2,
+  "explain": "Check your rear-view and side-view mirrors, then open the door with your far hand. This turns your body so you can see bicyclists.",
+  "page": 116
+ },
+ {
+  "id": "rules-050",
+  "topic": "Rules of the Road",
+  "q": "At an intersection with a green bicycle box painted in your lane, drivers must:",
+  "img": null,
+  "choices": [
+   "Stop inside the box when no bicyclists are present",
+   "Stop only if a bicyclist is in the box",
+   "Use the box as a right-turn lane",
+   "Stop behind the bicycle box, even when it is empty"
+  ],
+  "answer": 3,
+  "explain": "Drivers must stop behind the bicycle box (even when it's empty) and wait for a green light.",
+  "page": 116
+ },
+ {
+  "id": "special-001",
+  "topic": "Special Situations",
+  "q": "If an emergency vehicle using its siren and flashing lights is coming from any direction, you must:",
+  "img": null,
+  "choices": [
+   "Speed up to get out of its way",
+   "Pull as close as possible to the right side of the road and stop until it has passed",
+   "Slow down and keep rolling along the right side",
+   "Pull to the left and stop"
+  ],
+  "answer": 1,
+  "explain": "Pull as close as possible to the right side of the road and stop until the vehicle has passed. Slowly rolling is not acceptable.",
+  "page": 120
+ },
+ {
+  "id": "special-002",
+  "topic": "Special Situations",
+  "q": "It is illegal to follow closer than ___ behind an emergency vehicle responding to an alarm.",
+  "img": null,
+  "choices": [
+   "100 feet",
+   "200 feet",
+   "500 feet",
+   "300 feet"
+  ],
+  "answer": 3,
+  "explain": "It is illegal to follow closer than 300 feet behind an emergency vehicle responding to an alarm.",
+  "page": 120
+ },
+ {
+  "id": "special-003",
+  "topic": "Special Situations",
+  "q": "If an emergency vehicle approaches while you are in an intersection, you should:",
+  "img": null,
+  "choices": [
+   "Drive through the intersection and pull over as soon as it is safe",
+   "Stop in the middle of the intersection",
+   "Back out of the intersection",
+   "Turn left out of its way"
+  ],
+  "answer": 0,
+  "explain": "NEVER stop in the middle of an intersection. Drive through it and pull over as soon as it is safe.",
+  "page": 120
+ },
+ {
+  "id": "special-004",
+  "topic": "Special Situations",
+  "q": "After an emergency vehicle has passed you, you should:",
+  "img": null,
+  "choices": [
+   "Pull out right behind it",
+   "Use your right turn signal and pull back in quickly",
+   "Use your left turn signal, make sure the lane is clear and no other emergency vehicles are coming, then merge",
+   "Stay stopped until a police officer waves you on"
+  ],
+  "answer": 2,
+  "explain": "Use your left turn signal, make sure the lane is clear and no other emergency vehicles are approaching, then merge back into traffic.",
+  "page": 120
+ },
+ {
+  "id": "special-005",
+  "topic": "Special Situations",
+  "q": "You may not drive over an unprotected fire hose unless:",
+  "img": null,
+  "choices": [
+   "You drive slowly",
+   "No fire trucks are moving",
+   "It is the only way to reach your home",
+   "You are directed to by a firefighter or public safety official"
+  ],
+  "answer": 3,
+  "explain": "Do not drive over an unprotected fire hose unless directed to by a firefighter or public safety official.",
+  "page": 121
+ },
+ {
+  "id": "special-006",
+  "topic": "Special Situations",
+  "q": "If you cannot safely \"move over\" when passing a stopped emergency vehicle with flashing lights, you must:",
+  "img": null,
+  "choices": [
+   "Stop until the emergency vehicle leaves",
+   "Sound your horn as you pass",
+   "Pass at the posted speed limit",
+   "Still be cautious and reduce your speed to a reasonable and safe speed"
+  ],
+  "answer": 3,
+  "explain": "If moving over is not possible, you must still be cautious and reduce your speed to a reasonable and safe speed.",
+  "page": 120
+ },
+ {
+  "id": "special-007",
+  "topic": "Special Situations",
+  "q": "You must slow down and stay alert when you see which of these stopped ahead with its emergency lights flashing?",
+  "img": null,
+  "choices": [
+   "A police car or ambulance",
+   "A highway maintenance vehicle",
+   "A tow truck",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "This includes fire trucks, police cars, ambulances, disaster vehicles, highway maintenance vehicles, and recovery vehicles such as tow trucks with flashing lights.",
+  "page": 120,
+  "lock": true
+ },
+ {
+  "id": "special-008",
+  "topic": "Special Situations",
+  "q": "If you need help and see a police cruiser stopped on the side of the road, you should:",
+  "img": null,
+  "choices": [
+   "Stop behind the police cruiser",
+   "Pull in front of the police cruiser and ask for help",
+   "Walk up to the officer while they are dealing with another driver",
+   "Stop next to the cruiser in the travel lane"
+  ],
+  "answer": 1,
+  "explain": "Pull in front of the police cruiser and ask for help. Never stop behind a police cruiser, and do not approach an officer dealing with a stopped motorist.",
+  "page": 120
+ },
+ {
+  "id": "special-009",
+  "topic": "Special Situations",
+  "q": "It is illegal to drive by or park within ___ of a fire.",
+  "img": null,
+  "choices": [
+   "300 feet",
+   "500 feet",
+   "800 feet",
+   "1,000 feet"
+  ],
+  "answer": 2,
+  "explain": "It is illegal to drive by or park within 800 feet of a fire.",
+  "page": 121
+ },
+ {
+  "id": "special-010",
+  "topic": "Special Situations",
+  "q": "When a police officer signals you to pull over, you should:",
+  "img": null,
+  "choices": [
+   "Signal, check your mirrors, and move completely to the right side of the road",
+   "Pull over to the left side of the road",
+   "Stop right away in your travel lane",
+   "Keep driving until you reach a parking lot"
+  ],
+  "answer": 0,
+  "explain": "Put on your turn signal, check your mirrors, and carefully move completely to the right side of the road. Do NOT pull over to the left.",
+  "page": 121
+ },
+ {
+  "id": "special-011",
+  "topic": "Special Situations",
+  "q": "When you are stopped by a police officer, you should NOT stop your vehicle:",
+  "img": null,
+  "choices": [
+   "In an intersection",
+   "In front of a driveway",
+   "In a travel lane",
+   "All of the above"
+  ],
+  "answer": 3,
+  "explain": "Do not stop your vehicle in an intersection, in front of a driveway, or in a travel lane, unless the officer directs you to.",
+  "page": 122,
+  "lock": true
+ },
+ {
+  "id": "special-012",
+  "topic": "Special Situations",
+  "q": "If you are stopped by a police officer after dark, you should:",
+  "img": null,
+  "choices": [
+   "Turn off all lights",
+   "Leave your headlights on and turn on the interior overhead light",
+   "Turn on your high beams",
+   "Get out and stand behind your vehicle"
+  ],
+  "answer": 1,
+  "explain": "If it is dark, leave your headlights on and put the interior overhead light on.",
+  "page": 122
+ },
+ {
+  "id": "special-013",
+  "topic": "Special Situations",
+  "q": "During a traffic stop, when should you reach into the glove compartment for your registration?",
+  "img": null,
+  "choices": [
+   "As soon as you stop",
+   "While the officer is walking toward you",
+   "Only after the officer asks for your license and registration",
+   "Before the officer turns on the lights"
+  ],
+  "answer": 2,
+  "explain": "Wait until the officer asks for your license and registration before you or a passenger reach into the glove compartment.",
+  "page": 122
+ },
+ {
+  "id": "special-014",
+  "topic": "Special Situations",
+  "q": "If a police officer gives you a ticket, you should:",
+  "img": null,
+  "choices": [
+   "Argue so the officer will take it back",
+   "Refuse to accept it",
+   "Drive away before the officer returns",
+   "Not argue; you have the right to challenge the citation in court"
+  ],
+  "answer": 3,
+  "explain": "If the officer gives you a ticket, do not argue. Once issued, the officer cannot take it back, but you can challenge it in court.",
+  "page": 123
+ },
+ {
+  "id": "special-015",
+  "topic": "Special Situations",
+  "q": "If your rear tires are skidding to the left, you should:",
+  "img": null,
+  "choices": [
+   "Turn your steering wheel right",
+   "Hit the brakes hard",
+   "Turn your steering wheel left",
+   "Speed up"
+  ],
+  "answer": 2,
+  "explain": "Turn your steering wheel in the direction of the skid. If your rear tires are skidding to the left, turn your steering wheel left.",
+  "page": 123
+ },
+ {
+  "id": "special-016",
+  "topic": "Special Situations",
+  "q": "When your vehicle starts to skid, you should:",
+  "img": null,
+  "choices": [
+   "Hit the brakes hard",
+   "Slowly remove your foot from the gas pedal, shift into neutral, and do not brake",
+   "Press the gas pedal to regain control",
+   "Pull the parking brake"
+  ],
+  "answer": 1,
+  "explain": "Slowly remove your foot from the gas pedal and shift into neutral. Don't hit the brakes; you will make the skid worse.",
+  "page": 123
+ },
+ {
+  "id": "special-017",
+  "topic": "Special Situations",
+  "q": "If you drive off the pavement and onto the shoulder of the road, you should:",
+  "img": null,
+  "choices": [
+   "Steer sharply back onto the road right away",
+   "Brake hard to stop as quickly as possible",
+   "Speed up and steer back onto the road",
+   "Hold the wheel tightly, ease off the gas, brake gently, then steer gently back when traffic is clear"
+  ],
+  "answer": 3,
+  "explain": "Hold the steering wheel tightly, slowly remove your foot from the gas, gently brake, check traffic behind you, then steer gently back onto the road.",
+  "page": 124
+ },
+ {
+  "id": "special-018",
+  "topic": "Special Situations",
+  "q": "If you have a tire blowout, you should first:",
+  "img": null,
+  "choices": [
+   "Grip the steering wheel tightly and slowly remove your foot from the gas pedal",
+   "Brake hard",
+   "Turn sharply onto the shoulder",
+   "Speed up to keep control"
+  ],
+  "answer": 0,
+  "explain": "Grip the steering wheel tightly and slowly remove your foot from the gas pedal, then gently apply the brakes.",
+  "page": 124
+ },
+ {
+  "id": "special-019",
+  "topic": "Special Situations",
+  "q": "If your vehicle does NOT have antilock brakes and the brakes fail, you should first:",
+  "img": null,
+  "choices": [
+   "Shift into park",
+   "Turn off the engine",
+   "Pump the brake pedal several times rapidly",
+   "Steer into oncoming traffic lanes"
+  ],
+  "answer": 2,
+  "explain": "Pump the brake pedal several times rapidly to build up brake fluid pressure. Do not pump antilock brakes.",
+  "page": 124
+ },
+ {
+  "id": "special-020",
+  "topic": "Special Situations",
+  "q": "If your vehicle has antilock brakes and they fail to respond when you fully press the pedal, you should:",
+  "img": null,
+  "choices": [
+   "Pump the brake pedal rapidly",
+   "Downshift to a lower gear and gently apply the parking brake",
+   "Turn off the engine",
+   "Shift into reverse"
+  ],
+  "answer": 1,
+  "explain": "Downshift to a lower gear and apply the parking brake gently. Do not pump antilock brakes.",
+  "page": 124
+ },
+ {
+  "id": "special-021",
+  "topic": "Special Situations",
+  "q": "If your gas pedal sticks, you should:",
+  "img": null,
+  "choices": [
+   "Turn off the engine right away",
+   "Reach down with your hand to free the pedal",
+   "Shift into park",
+   "Put the car in neutral and press the brake pedal to slow down"
+  ],
+  "answer": 3,
+  "explain": "Put your car in neutral and press the brake pedal to slow down, then try to free the gas pedal with your foot.",
+  "page": 124
+ },
+ {
+  "id": "special-022",
+  "topic": "Special Situations",
+  "q": "If a vehicle is driving toward you head on in your lane, you should:",
+  "img": null,
+  "choices": [
+   "Slow down, pull to the right, and sound your horn",
+   "Swerve to the left",
+   "Speed up and flash your lights",
+   "Stop in your lane"
+  ],
+  "answer": 0,
+  "explain": "Slow down and pull to the right. Sound your horn to alert the other driver.",
+  "page": 125
+ },
+ {
+  "id": "special-023",
+  "topic": "Special Situations",
+  "q": "If your vehicle stalls on railroad tracks and a train is coming, get everyone out and:",
+  "img": null,
+  "choices": [
+   "Stay next to the vehicle",
+   "Run along the tracks away from the train",
+   "Run away from the tracks at a 45 degree angle in the direction the train is coming",
+   "Try to push the vehicle off the tracks"
+  ],
+  "answer": 2,
+  "explain": "Get everyone out immediately. To avoid wreckage, run at a 45 degree angle away from the tracks in the direction the train is coming, then call 911.",
+  "page": 125
+ },
+ {
+  "id": "special-024",
+  "topic": "Special Situations",
+  "q": "If your car drives into water, you should:",
+  "img": null,
+  "choices": [
+   "Open the door right away",
+   "Stay buckled until the car stops sinking",
+   "Wait for the car to fill with water before moving",
+   "Unfasten your safety belt and escape through a window"
+  ],
+  "answer": 3,
+  "explain": "Unfasten your safety belt and escape through a window. Do not open a door; water would rush in and the vehicle could flip.",
+  "page": 127
+ },
+ {
+  "id": "special-025",
+  "topic": "Special Situations",
+  "q": "When you are involved in a crash, even a small one, you must:",
+  "img": null,
+  "choices": [
+   "Stop your vehicle and never leave the scene",
+   "Leave if there is no damage to your car",
+   "Drive to the nearest police station before stopping",
+   "Leave a note and drive away"
+  ],
+  "answer": 0,
+  "explain": "You must stop your vehicle. Never leave the scene of a crash; you could be charged with a \"hit and run\" violation.",
+  "page": 129
+ },
+ {
+  "id": "special-026",
+  "topic": "Special Situations",
+  "q": "You must file a crash report within ___ days of a crash that causes injury, death, or $1,000 or more in property damage.",
+  "img": null,
+  "choices": [
+   "3",
+   "5",
+   "7",
+   "10"
+  ],
+  "answer": 1,
+  "explain": "You must file a written report with the RMV within five days of the crash.",
+  "page": 131
+ },
+ {
+  "id": "special-027",
+  "topic": "Special Situations",
+  "q": "You must report a crash that causes property damage of:",
+  "img": null,
+  "choices": [
+   "$500 or more",
+   "$750 or more",
+   "$1,000 or more",
+   "$2,000 or more"
+  ],
+  "answer": 2,
+  "explain": "You must report any crash that causes someone to be killed or hurt, or that causes $1,000 or more in property damage.",
+  "page": 131
+ },
+ {
+  "id": "special-028",
+  "topic": "Special Situations",
+  "q": "A required crash report must be filed with:",
+  "img": null,
+  "choices": [
+   "Only your insurance company",
+   "Only the local police department",
+   "Only the RMV",
+   "Both the RMV and the local police department"
+  ],
+  "answer": 3,
+  "explain": "File a crash report with both the RMV and the local police department. Just reporting a crash to your insurance company is not enough.",
+  "page": 129
+ },
+ {
+  "id": "special-029",
+  "topic": "Special Situations",
+  "q": "When helping at a crash, you should NOT move an injured person unless:",
+  "img": null,
+  "choices": [
+   "It is absolutely necessary because of a life-threatening situation",
+   "They ask you to",
+   "You need to clear the road for traffic",
+   "They are bleeding"
+  ],
+  "answer": 0,
+  "explain": "Don't move an injured person unless absolutely necessary. If you must, fully support the person's head and spine.",
+  "page": 129
+ },
+ {
+  "id": "special-030",
+  "topic": "Special Situations",
+  "q": "If you drive by a crash where police and emergency vehicles are already present, you should:",
+  "img": null,
+  "choices": [
+   "Stop to see if you can help",
+   "Slow down to look at the crash",
+   "Reduce your speed, drive carefully, and not stop to sightsee",
+   "Speed up to get past quickly"
+  ],
+  "answer": 2,
+  "explain": "Reduce your speed and drive carefully. Do not stop or slow down to \"sightsee\"; it is dangerous and causes traffic problems.",
+  "page": 131
+ },
+ {
+  "id": "special-031",
+  "topic": "Special Situations",
+  "q": "If you witness a crash and no police are there, flares or emergency triangles should be placed at least ___ in front of and behind the crash.",
+  "img": null,
+  "choices": [
+   "50 feet",
+   "200 feet",
+   "100 feet",
+   "500 feet"
+  ],
+  "answer": 1,
+  "explain": "If anyone has flares, emergency triangles, or reflectors, put them 200 feet or more in front of and behind the crash.",
+  "page": 131
+ },
+ {
+  "id": "special-032",
+  "topic": "Special Situations",
+  "q": "If electrical wires have fallen on a vehicle after a crash, you should:",
+  "img": null,
+  "choices": [
+   "Help the people get out of the vehicle",
+   "Move the wires with a dry stick",
+   "Touch the vehicle to check if it is safe",
+   "Tell the people inside to stay inside until emergency personnel arrive"
+  ],
+  "answer": 3,
+  "explain": "Do not go near fallen wires or touch the vehicle. Tell the people inside to remain inside until emergency personnel arrive.",
+  "page": 131
+ },
+ {
+  "id": "special-033",
+  "topic": "Special Situations",
+  "q": "When approaching a work zone, the FIRST thing you must do is:",
+  "img": null,
+  "choices": [
+   "Change lanes",
+   "Slow down and look for guidance on how to travel through the area",
+   "Turn on your high beams",
+   "Sound your horn to warn workers"
+  ],
+  "answer": 1,
+  "explain": "When approaching a work zone, the FIRST thing you must do is SLOW DOWN and look for guidance on how to safely travel through the area.",
+  "page": 89
+ },
+ {
+  "id": "special-034",
+  "topic": "Special Situations",
+  "q": "If your headlights suddenly go out while you are driving, you should:",
+  "img": null,
+  "choices": [
+   "Turn on your parking lights, emergency flashers, or turn signal, and pull off the road as quickly as possible",
+   "Stop right away in your travel lane",
+   "Keep driving with your interior light on",
+   "Speed up to get home before it gets darker"
+  ],
+  "answer": 0,
+  "explain": "Turn on your parking lights, emergency flashers, or turn signal, and try the headlight switch a few times. Pull off the road as quickly as possible and leave your emergency flashers on.",
+  "page": 125
+ },
+ {
+  "id": "special-035",
+  "topic": "Special Situations",
+  "q": "You are in a crash that causes only property damage and no one is hurt. The Driver Removal Law requires you to:",
+  "img": null,
+  "choices": [
+   "Leave the vehicles where they are until police arrive",
+   "Move the vehicles out of the travel lanes to a safe location, if possible",
+   "Wait for your insurance company before moving the vehicles",
+   "Leave the scene once you have exchanged phone numbers"
+  ],
+  "answer": 1,
+  "explain": "If there are no injuries, the Driver Removal Law requires that vehicles be moved out of travel lanes to a safe location.",
+  "page": 129
+ }
+]
